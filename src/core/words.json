@@ -1,0 +1,382 @@
+{
+ "cards": [
+  {
+   "number": 1,
+   "name": "The Rider",
+   "means": "News, and soon.",
+   "thing": "Some news,",
+   "colour": "on its way to you.",
+   "tries": "Answer the door.",
+   "long": "Somebody brings news, and quickly. It is a card for messages, visitors and anything that turns up at the door. The cards beside it say what kind of news.",
+   "helps": "He never stays long."
+  },
+  {
+   "number": 2,
+   "name": "The Clover",
+   "means": "Luck. A little of it.",
+   "thing": "A bit of luck,",
+   "colour": "and lucky too.",
+   "tries": "Take a small chance.",
+   "long": "A small piece of luck that does not last. Find a coin on the pavement and you have had your clover. Use it while it is green.",
+   "helps": "Small, green and soon gone."
+  },
+  {
+   "number": 3,
+   "name": "The Ship",
+   "means": "Travel, or distance.",
+   "thing": "A journey,",
+   "colour": "from far away.",
+   "tries": "Go and see for yourself.",
+   "long": "Travel, and the things you want that are a long way off. It can be a real journey, or a plan that needs time to come in.",
+   "helps": "It has not arrived yet."
+  },
+  {
+   "number": 4,
+   "name": "The House",
+   "means": "Home and family.",
+   "thing": "Your own house,",
+   "colour": "close to home.",
+   "tries": "Start at home.",
+   "long": "Home, family, and whatever feels safe and your own. It can also be a building, or the way things are done in it.",
+   "helps": "Who lives there?"
+  },
+  {
+   "number": 5,
+   "name": "The Tree",
+   "means": "Slow, sure growth.",
+   "thing": "A deep root,",
+   "colour": "growing slowly.",
+   "tries": "Give it time.",
+   "long": "Something that grows slowly and has roots. A long friendship is a tree, and so is a skill. Old books read it as health. We leave that one to doctors.",
+   "helps": "You cannot hurry a tree."
+  },
+  {
+   "number": 6,
+   "name": "The Clouds",
+   "means": "Doubt and confusion.",
+   "thing": "A muddle,",
+   "colour": "and not at all clear.",
+   "tries": "Wait till you can see.",
+   "long": "You cannot see clearly yet. Something is muddled, or nobody has told you all of it. Clouds move, so wait if you can.",
+   "helps": "Read it again tomorrow."
+  },
+  {
+   "number": 7,
+   "name": "The Snake",
+   "means": "Desire, or deceit.",
+   "thing": "A temptation,",
+   "colour": "with a twist in it.",
+   "tries": "Ask what it is after.",
+   "long": "Something you want that may not be good for you, or a person who goes about things by the long way round. It is clever, and it does not say everything.",
+   "helps": "What is it after?"
+  },
+  {
+   "number": 8,
+   "name": "The Coffin",
+   "means": "An ending.",
+   "thing": "An ending,",
+   "colour": "over and done with.",
+   "tries": "Let it be over.",
+   "long": "Something is over. It is the card people worry about, and in a reading it means the end of a job, a habit or a quarrel. The place it leaves is empty, so there is room.",
+   "helps": "Close the lid."
+  },
+  {
+   "number": 9,
+   "name": "The Flowers",
+   "means": "A gift. A kind word.",
+   "thing": "A present,",
+   "colour": "given with a smile.",
+   "tries": "Say thank you.",
+   "long": "A present, a compliment, an invitation. Somebody means well. It is one of the friendliest cards in the pack.",
+   "helps": "Say thank you."
+  },
+  {
+   "number": 10,
+   "name": "The Scythe",
+   "means": "A sudden cut.",
+   "thing": "A quick choice,",
+   "colour": "cut short.",
+   "tries": "Decide, and be done.",
+   "long": "A sudden cut. A decision that cannot be taken back, or something that stops short. It is sharp, so look at what lies next to it.",
+   "helps": "Mind your toes."
+  },
+  {
+   "number": 11,
+   "name": "The Rod",
+   "means": "A quarrel. On and on.",
+   "thing": "An argument,",
+   "colour": "over and over again.",
+   "tries": "Let them have it.",
+   "long": "A quarrel, or anything that is said and done over and over. It can be practice too, since that is also the same thing again and again.",
+   "helps": "Not this again."
+  },
+  {
+   "number": 12,
+   "name": "The Birds",
+   "means": "Talk, and some worry.",
+   "thing": "A conversation,",
+   "colour": "talked about too much.",
+   "tries": "Ring them up.",
+   "long": "Talk: a phone call, gossip, two people chattering on a branch. It has some nerves in it as well.",
+   "helps": "Who said what?"
+  },
+  {
+   "number": 13,
+   "name": "The Child",
+   "means": "A small beginning.",
+   "thing": "A fresh start,",
+   "colour": "brand new.",
+   "tries": "Start very small.",
+   "long": "Something small and new. It could be a child, a first try, or an idea nobody has spoiled yet.",
+   "helps": "Keep it simple."
+  },
+  {
+   "number": 14,
+   "name": "The Fox",
+   "means": "Cleverness, or a trick.",
+   "thing": "A trick,",
+   "colour": "and not quite honest.",
+   "tries": "Check it twice.",
+   "long": "Somebody clever is looking after themselves. That might be a trick, or it might be you, doing your job well. Check the small print.",
+   "helps": "Count your chickens."
+  },
+  {
+   "number": 15,
+   "name": "The Bear",
+   "means": "Strength. Somebody big.",
+   "thing": "A strong friend,",
+   "colour": "with real weight.",
+   "tries": "Be big about it.",
+   "long": "Strength, and somebody big: a boss, a parent, a friend you would want on your side. It protects, and it can also sit on you.",
+   "helps": "Is it on your side?"
+  },
+  {
+   "number": 16,
+   "name": "The Stars",
+   "means": "Hope, and a direction.",
+   "thing": "A hope,",
+   "colour": "and worth wishing for.",
+   "tries": "Pick a star. Follow it.",
+   "long": "Hope, and a direction to go in. A lot of small lights add up to a map.",
+   "helps": "Pick one and follow it."
+  },
+  {
+   "number": 17,
+   "name": "The Stork",
+   "means": "Change for the better.",
+   "thing": "A change,",
+   "colour": "already changing.",
+   "tries": "Change one thing.",
+   "long": "A change, usually for the better. A move, a new arrangement, things put back in a different order. Storks come back every year, so this one may too.",
+   "helps": "New nest, same bird."
+  },
+  {
+   "number": 18,
+   "name": "The Dog",
+   "means": "A friend you can trust.",
+   "thing": "A loyal friend,",
+   "colour": "and you can trust it.",
+   "tries": "Ask a friend.",
+   "long": "A friend you can count on. If the card beside it is a hard one, this says who to ask for help.",
+   "helps": "It is already at the door."
+  },
+  {
+   "number": 19,
+   "name": "The Tower",
+   "means": "Being alone. An office.",
+   "thing": "An office,",
+   "colour": "and a little cold.",
+   "tries": "Stand back and look.",
+   "long": "An office, a rule, a wall. You can see a long way from a tower, and it is lonely at the top.",
+   "helps": "Who has the key?"
+  },
+  {
+   "number": 20,
+   "name": "The Garden",
+   "means": "People. Being seen.",
+   "thing": "A party,",
+   "colour": "out in the open.",
+   "tries": "Go where people are.",
+   "long": "Out among people: a party, a park, a meeting, everybody looking. What is in the garden is not a secret.",
+   "helps": "You might meet somebody."
+  },
+  {
+   "number": 21,
+   "name": "The Mountain",
+   "means": "Something in the way.",
+   "thing": "An obstacle,",
+   "colour": "and stuck for now.",
+   "tries": "Go round it.",
+   "long": "Something large is in the way. It is not against you. It is only a mountain, and there is usually a way round.",
+   "helps": "Pack a lunch."
+  },
+  {
+   "number": 22,
+   "name": "The Paths",
+   "means": "A choice.",
+   "thing": "A choice,",
+   "colour": "with two ways to go.",
+   "tries": "Pick one, and go.",
+   "long": "A choice between two ways. Standing at the fork for ever is a choice as well.",
+   "helps": "You can only walk one."
+  },
+  {
+   "number": 23,
+   "name": "The Mice",
+   "means": "Small losses. Worry.",
+   "thing": "A worry,",
+   "colour": "a little less each day.",
+   "tries": "Stop the small leak.",
+   "long": "Something is wearing away a little at a time: money, sleep, patience. One mouse is easy to miss.",
+   "helps": "Where is the hole?"
+  },
+  {
+   "number": 24,
+   "name": "The Heart",
+   "means": "Love.",
+   "thing": "A love story,",
+   "colour": "and close to your heart.",
+   "tries": "Say it out loud.",
+   "long": "Love, and whatever you do gladly. It is as simple as it looks.",
+   "helps": "You know who."
+  },
+  {
+   "number": 25,
+   "name": "The Ring",
+   "means": "A promise, or a deal.",
+   "thing": "A promise,",
+   "colour": "with strings tied on.",
+   "tries": "Keep your word.",
+   "long": "A promise, a deal, a marriage, a contract. Anything with two sides that goes round and comes back.",
+   "helps": "Read it before you sign."
+  },
+  {
+   "number": 26,
+   "name": "The Book",
+   "means": "A secret. A lesson.",
+   "thing": "A secret,",
+   "colour": "kept very quiet.",
+   "tries": "Read up on it.",
+   "long": "A secret, or something still to learn. The book is shut. Somebody knows what is in it, and it could be you if you study.",
+   "helps": "Turn the page."
+  },
+  {
+   "number": 27,
+   "name": "The Letter",
+   "means": "A message in writing.",
+   "thing": "A letter,",
+   "colour": "put down in writing.",
+   "tries": "Write it down.",
+   "long": "Something in writing: a letter, a form, a message, a bill. If it matters, get it on paper.",
+   "helps": "Have you answered it?"
+  },
+  {
+   "number": 28,
+   "name": "The Gentleman",
+   "means": "A man, or you.",
+   "thing": "A certain man,",
+   "colour": "and he is part of it.",
+   "tries": "Ask him.",
+   "long": "A man in the story, or you, if you chose him. The cards around him say what he is busy with.",
+   "helps": "Hat on, ready to go."
+  },
+  {
+   "number": 29,
+   "name": "The Lady",
+   "means": "A woman, or you.",
+   "thing": "A certain lady,",
+   "colour": "and she is part of it.",
+   "tries": "Ask her.",
+   "long": "A woman in the story, or you, if you chose her. The cards around her say what she has on her mind.",
+   "helps": "She has seen all this before."
+  },
+  {
+   "number": 30,
+   "name": "The Lilies",
+   "means": "Peace. Growing older.",
+   "thing": "Peace and quiet,",
+   "colour": "in no hurry at all.",
+   "tries": "Sit down for a while.",
+   "long": "Peace, and the calm that comes with years. It asks you to slow down. Old books also see an older person here.",
+   "helps": "Sit for a while."
+  },
+  {
+   "number": 31,
+   "name": "The Sun",
+   "means": "Success and warmth.",
+   "thing": "A fine day,",
+   "colour": "warm and bright.",
+   "tries": "Get some sun on you.",
+   "long": "The best day of the summer. Things go well, you have the energy, and you can see where you are going.",
+   "helps": "Go outside."
+  },
+  {
+   "number": 32,
+   "name": "The Moon",
+   "means": "Feelings. A good name.",
+   "thing": "A feeling,",
+   "colour": "and people will notice.",
+   "tries": "Sleep on it.",
+   "long": "Feelings, and what other people think of you. In this pack the moon is about being noticed, and about what you notice at night.",
+   "helps": "Sleep on it."
+  },
+  {
+   "number": 33,
+   "name": "The Key",
+   "means": "An answer. Certainty.",
+   "thing": "An answer,",
+   "colour": "and that is certain.",
+   "tries": "Try the obvious key.",
+   "long": "It fits. An answer, a certainty, a door that opens. When it lands beside another card, take that card seriously.",
+   "helps": "Try the obvious one."
+  },
+  {
+   "number": 34,
+   "name": "The Fish",
+   "means": "Money, and plenty.",
+   "thing": "Some money,",
+   "colour": "worth a good deal.",
+   "tries": "Count it first.",
+   "long": "Money, and plenty of something. Fish come in numbers, and they are hard to hold.",
+   "helps": "Count them first."
+  },
+  {
+   "number": 35,
+   "name": "The Anchor",
+   "means": "Holding on. Hope.",
+   "thing": "Steady work,",
+   "colour": "and here to stay.",
+   "tries": "Hold on.",
+   "long": "Something that holds. Steady work, a place to stay, a hope you keep. In the old game this is the card that wins.",
+   "helps": "Do not let go."
+  },
+  {
+   "number": 36,
+   "name": "The Cross",
+   "means": "A burden to carry.",
+   "thing": "A heavy load,",
+   "colour": "and it weighs on you.",
+   "tries": "Put it down a minute.",
+   "long": "A load you have to carry for now. It is the last card in the pack and the heaviest one, so look for who could help.",
+   "helps": "Put it down a minute."
+  }
+ ],
+ "places": [
+  {
+   "name": "The past",
+   "lies": "Left of you, and the corner above it"
+  },
+  {
+   "name": "On your mind",
+   "lies": "Above you, and the corner to the right of it"
+  },
+  {
+   "name": "The reason why",
+   "lies": "Below you, and the corner to the left of it"
+  },
+  {
+   "name": "What is next",
+   "lies": "Right of you, and the corner below it"
+  }
+ ]
+}

@@ -1,16 +1,19 @@
 # How AI was used
 
-ESPERON is made with the help of generative AI models. This page says what they did, what I did, and how the work is checked. It covers the work up to 2026-12-28: a brief, and trial paintings.
+ESPERON is made with the help of generative AI models. This page says what they did, what I did, and how the work is checked. It covers the work up to 2026-12-28: a brief, trial paintings, and the rules of a reading.
 
 ## What generative AI models did
 
 - **The brief.** Wrote [`BRIEF.md`](BRIEF.md), from what I asked for and from the notes kept with the Atari cartridge.
-- **The trial paintings.** Wrote what each card shows, and an image model painted it. The words it was given are in [`tools/trial.py`](tools/trial.py). One look is like an old print, one like a sailor's tattoo and one like carved wood. Nothing was engraved, inked or carved.
+- **The code.** Wrote the shuffle, the layouts, the readings and the tests.
+- **The words.** Wrote what each card means, for the cartridge and its booklet first. They are used here as they are.
+- **The pack.** Wrote what each of the 36 cards shows, in [`tools/paint.py`](tools/paint.py), and an image model is painting them. They look like hand-coloured prints, and nothing was engraved.
+- **The trial paintings.** Wrote what each card shows, and an image model painted it. The words it was given are in [`art/trials/trial.py`](art/trials/trial.py). One look is like an old print, one like a sailor's tattoo and one like carved wood. Nothing was engraved, inked or carved.
 - **The documents.** Wrote the README, the journal and this page.
 
 ## What I did
 
-I asked for a bigger web version of the cartridge, as the other four machines have, with artwork for the cards from an image model and a book to download.
+I asked for a bigger web version of the cartridge, as the other four machines have, with artwork for the cards from an image model and a book to download. I chose the old print from the three looks on trial.
 
 I am not an expert on these cards.
 
@@ -20,7 +23,7 @@ The cards are from *Das Spiel der Hoffnung*, a board game that Johann Kaspar Hec
 
 ## How the work is checked
 
-There is nothing to play or read yet, so nothing has been tested.
+There is no page to use yet. `pnpm test` opens 600 of the cartridge's readings and compares what they say with the cartridge's own Python. It checks that a shuffle puts every card in every place as often as any other, that a reading works wherever your card falls, and that links read back the same.
 
 Mistakes may remain. If you find one, please [open an issue](https://github.com/retroverse-studios/esperon/issues) or send a pull request.
 

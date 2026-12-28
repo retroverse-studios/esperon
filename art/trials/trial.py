@@ -1,10 +1,10 @@
 """Four cards in three looks, to choose the look of the painted pack from.
 
-    python3 tools/trial.py        paints into art/raw/, which git ignores. `limn` sends the words to an image model.
+    python3 art/trials/trial.py        paints into art/raw/, which git ignores. `limn` sends the words to an image model.
 """
 import os, subprocess
 
-OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "art", "raw", "")
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "raw", "")
 os.makedirs(OUT, exist_ok=True)
 
 END = " Only what is described and nothing added, one large simple subject in the middle that reads at a small size, tall upright picture. No text, no letters, no numbers, no signature, no border."

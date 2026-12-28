@@ -9,3 +9,7 @@ How the big ESPERON came about: what was asked for, what was built, what was sen
 **Three looks.** ARCANON has linocut, storybook paint and gold ink, and HEXON has ink and wash, so these are new ones. An old hand-coloured print, because that is how the real cards looked in the 1800s. A sailor's tattoo, because it already has ships, anchors, hearts and snakes. And carved, painted wood, like the ship in ESPERON's cabinet at the arcade. The trial cards are the Ship, the Fox, the Letter and the Lady: a big thing, an animal, a small flat thing and a person.
 
 **The first try.** The old print came out as a patchwork, every colour on everything, and the carvings had a lamp in the picture. Both were painted again with better words, and a colour named for each thing.
+
+**Old print.** Michael chose it over the tattoo and the carving. Every card has its own few colours written down, and a program gives all of them the same paper afterwards, because the model paints it a little different each time.
+
+**The rules.** These were written while the cards were being painted. The cartridge always deals your card to one of the 16 middle places, so that it has eight neighbours. Here it lies wherever it falls, as on a real table. At an edge something is missing, and the reading says so: "There is nothing behind you."
