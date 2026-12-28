@@ -8,7 +8,34 @@
    "colour": "on its way to you.",
    "tries": "Answer the door.",
    "long": "Somebody brings news, and quickly. It is a card for messages, visitors and anything that turns up at the door. The cards beside it say what kind of news.",
-   "helps": "He never stays long."
+   "helps": "He never stays long.",
+   "more": "The Rider is the knock at the door, the phone lighting up, the neighbour who has just heard. What he brings is small and quick, and it is new to you. He does not decide anything. He tells you, and off he goes.",
+   "first": "Some news. The card after him says what it is about.",
+   "second": "It is on the move, and it is coming your way.",
+   "pairs": [
+    {
+     "cards": [
+      1,
+      9
+     ],
+     "says": "Somebody is pleased to be the one telling you."
+    },
+    {
+     "cards": [
+      1,
+      23
+     ],
+     "says": "You hear from somebody a little less than you used to."
+    },
+    {
+     "cards": [
+      34,
+      1
+     ],
+     "says": "A refund, or the money you lent in March."
+    }
+   ],
+   "apart": "The Letter is news as well, but you can keep a letter in a drawer. The Rider says it out loud."
   },
   {
    "number": 2,
@@ -18,7 +45,34 @@
    "colour": "and lucky too.",
    "tries": "Take a small chance.",
    "long": "A small piece of luck that does not last. Find a coin on the pavement and you have had your clover. Use it while it is green.",
-   "helps": "Small, green and soon gone."
+   "helps": "Small, green and soon gone.",
+   "more": "This is luck of the everyday size: a parking space, the last loaf, a shower that stops as you step out. It costs nothing and it does not wait. Nobody retires on a clover.",
+   "first": "A small chance. Look at the next card to see where it is lying.",
+   "second": "It goes a bit better than it had any right to.",
+   "pairs": [
+    {
+     "cards": [
+      2,
+      25
+     ],
+     "says": "An offer with conditions. It is still an offer, so read them."
+    },
+    {
+     "cards": [
+      2,
+      13
+     ],
+     "says": "The first go comes off, which is no promise about the second."
+    },
+    {
+     "cards": [
+      21,
+      2
+     ],
+     "says": "The thing in your way turns out to have a gate in it."
+    }
+   ],
+   "apart": "The Sun is a whole good day. The Clover is five good minutes."
   },
   {
    "number": 3,
@@ -28,7 +82,34 @@
    "colour": "from far away.",
    "tries": "Go and see for yourself.",
    "long": "Travel, and the things you want that are a long way off. It can be a real journey, or a plan that needs time to come in.",
-   "helps": "It has not arrived yet."
+   "helps": "It has not arrived yet.",
+   "more": "Somebody is going somewhere, or something is coming from a long way off. It can be a holiday, a move, a parcel, or a person you miss. Ships are slow, and you cannot see the other side from the beach.",
+   "first": "A journey, or a wish for one.",
+   "second": "It is far away, in miles or in time.",
+   "pairs": [
+    {
+     "cards": [
+      3,
+      6
+     ],
+     "says": "You want to go. You have not worked out where, or why."
+    },
+    {
+     "cards": [
+      3,
+      4
+     ],
+     "says": "The trip is a visit home."
+    },
+    {
+     "cards": [
+      18,
+      3
+     ],
+     "says": "A friend who lives a long way away. You could ring."
+    }
+   ],
+   "apart": "The Rider is quick and close. The Ship is slow and far."
   },
   {
    "number": 4,
@@ -38,7 +119,34 @@
    "colour": "close to home.",
    "tries": "Start at home.",
    "long": "Home, family, and whatever feels safe and your own. It can also be a building, or the way things are done in it.",
-   "helps": "Who lives there?"
+   "helps": "Who lives there?",
+   "more": "Your own front door, and whatever is behind it: the family, the flat, the chair that is yours. It is where you are when you do not have to be polite. It can also be a business, if the business feels like a family.",
+   "first": "Home, or the people in it.",
+   "second": "It is close, familiar, and yours to look after.",
+   "pairs": [
+    {
+     "cards": [
+      4,
+      12
+     ],
+     "says": "Everybody at home has an opinion about it."
+    },
+    {
+     "cards": [
+      4,
+      17
+     ],
+     "says": "You are moving, or moving the furniture, which is how it starts."
+    },
+    {
+     "cards": [
+      19,
+      4
+     ],
+     "says": "You work at the kitchen table."
+    }
+   ],
+   "apart": "The Tower is a building with rules. The House is a building with slippers."
   },
   {
    "number": 5,
@@ -48,7 +156,34 @@
    "colour": "growing slowly.",
    "tries": "Give it time.",
    "long": "Something that grows slowly and has roots. A long friendship is a tree, and so is a skill. Old books read it as health. We leave that one to doctors.",
-   "helps": "You cannot hurry a tree."
+   "helps": "You cannot hurry a tree.",
+   "more": "Anything that took years: a friendship, a trade, a family, a garden. It has roots, so it does not move, and it can stand a bad winter. If you are in a hurry, this is an annoying card to get.",
+   "first": "Something with a long history. Ask how it began.",
+   "second": "Slowly. It is happening, and you will not catch it happening.",
+   "pairs": [
+    {
+     "cards": [
+      5,
+      24
+     ],
+     "says": "An old love, of a person or a place or a football club."
+    },
+    {
+     "cards": [
+      5,
+      10
+     ],
+     "says": "Something long established is being cut back. Trees often grow again."
+    },
+    {
+     "cards": [
+      13,
+      5
+     ],
+     "says": "You have started. The next part is mostly waiting and watering."
+    }
+   ],
+   "apart": "The Anchor holds on. The Tree grows."
   },
   {
    "number": 6,
@@ -58,7 +193,34 @@
    "colour": "and not at all clear.",
    "tries": "Wait till you can see.",
    "long": "You cannot see clearly yet. Something is muddled, or nobody has told you all of it. Clouds move, so wait if you can.",
-   "helps": "Read it again tomorrow."
+   "helps": "Read it again tomorrow.",
+   "more": "You are in the middle of it and you cannot see the edges. Somebody has not told you something, or you have been told four things that do not match. On our card one cloud is light and the other is dark, so it could go either way.",
+   "first": "A muddle. The next card says what it is about, or who made it.",
+   "second": "Nobody is sure about this, and that includes whoever sounds sure.",
+   "pairs": [
+    {
+     "cards": [
+      6,
+      27
+     ],
+     "says": "An email that makes less sense each time you read it. Ask them."
+    },
+    {
+     "cards": [
+      6,
+      31
+     ],
+     "says": "It was confusing, and it is clearing up."
+    },
+    {
+     "cards": [
+      33,
+      6
+     ],
+     "says": "You have an answer, and you are not certain it goes with this question."
+    }
+   ],
+   "apart": "The Mountain stands in your way where you can see it. With the Clouds, you cannot tell what is in your way."
   },
   {
    "number": 7,
@@ -68,7 +230,34 @@
    "colour": "with a twist in it.",
    "tries": "Ask what it is after.",
    "long": "Something you want that may not be good for you, or a person who goes about things by the long way round. It is clever, and it does not say everything.",
-   "helps": "What is it after?"
+   "helps": "What is it after?",
+   "more": "You want it, and some part of you has already started making excuses. It can also be somebody clever who takes the long way round to say what they are after. Snakes are not wicked. They are only hard to read.",
+   "first": "A temptation, or somebody who is good at them.",
+   "second": "There is more to it, and it has not been mentioned.",
+   "pairs": [
+    {
+     "cards": [
+      7,
+      34
+     ],
+     "says": "A bargain. Ask yourself what the catch is, and then ask the seller."
+    },
+    {
+     "cards": [
+      7,
+      26
+     ],
+     "says": "Something you want, and have told nobody about."
+    },
+    {
+     "cards": [
+      9,
+      7
+     ],
+     "says": "A present from somebody who would like something back."
+    }
+   ],
+   "apart": "The Fox tricks you. The Snake lets you talk yourself into it."
   },
   {
    "number": 8,
@@ -78,7 +267,34 @@
    "colour": "over and done with.",
    "tries": "Let it be over.",
    "long": "Something is over. It is the card people worry about, and in a reading it means the end of a job, a habit or a quarrel. The place it leaves is empty, so there is room.",
-   "helps": "Close the lid."
+   "helps": "Close the lid.",
+   "more": "This is the card people do not like to turn over. It means that something has finished: a job, a lease, a quarrel, a habit you were tired of. It does not mean that anybody is going to die, and no card does. Our coffin has flowers on it, because an ending can be a kindness.",
+   "first": "Something is over. The next card says what, or what comes with it.",
+   "second": "Finished. You can stop carrying it about.",
+   "pairs": [
+    {
+     "cards": [
+      8,
+      13
+     ],
+     "says": "One thing ends and a small new one is already there."
+    },
+    {
+     "cards": [
+      8,
+      6
+     ],
+     "says": "It might be over. Nobody has quite said so."
+    },
+    {
+     "cards": [
+      11,
+      8
+     ],
+     "says": "The argument has finished. Do not go back in to win it."
+    }
+   ],
+   "apart": "The Scythe is the moment of the cut. The Coffin is the quiet afterwards."
   },
   {
    "number": 9,
@@ -88,7 +304,34 @@
    "colour": "given with a smile.",
    "tries": "Say thank you.",
    "long": "A present, a compliment, an invitation. Somebody means well. It is one of the friendliest cards in the pack.",
-   "helps": "Say thank you."
+   "helps": "Say thank you.",
+   "more": "Something nice, on purpose: a bunch of flowers, a thank-you, a seat saved for you. It is a card with good manners. It is small, and people remember it for years.",
+   "first": "A kindness. The next card shows who it is from, or how it is wrapped.",
+   "second": "It is meant kindly, whatever else it is.",
+   "pairs": [
+    {
+     "cards": [
+      9,
+      1
+     ],
+     "says": "An invitation is on its way, and you may need to find a clean shirt."
+    },
+    {
+     "cards": [
+      9,
+      14
+     ],
+     "says": "Flattery. Enjoy it, and count your change."
+    },
+    {
+     "cards": [
+      36,
+      9
+     ],
+     "says": "It is hard work, and somebody has noticed and is being kind about it."
+    }
+   ],
+   "apart": "The Heart is love. The Flowers are good manners, and sometimes the one leads to the other."
   },
   {
    "number": 10,
@@ -98,7 +341,34 @@
    "colour": "cut short.",
    "tries": "Decide, and be done.",
    "long": "A sudden cut. A decision that cannot be taken back, or something that stops short. It is sharp, so look at what lies next to it.",
-   "helps": "Mind your toes."
+   "helps": "Mind your toes.",
+   "more": "Quick and sharp, and it cannot be put back. It can be a decision, a haircut, a job that ends on a Friday, or the moment you finally say no. There is wheat lying beside our scythe, because it is a tool for bringing the harvest in.",
+   "first": "A decision, taken fast.",
+   "second": "It stops sooner than you thought it would.",
+   "pairs": [
+    {
+     "cards": [
+      10,
+      33
+     ],
+     "says": "You have decided, and you are sure about it."
+    },
+    {
+     "cards": [
+      10,
+      11
+     ],
+     "says": "One sharp word, and now there is a row."
+    },
+    {
+     "cards": [
+      3,
+      10
+     ],
+     "says": "The trip is cut short, or it is only a weekend after all."
+    }
+   ],
+   "apart": "The Coffin is an ending that has settled. The Scythe is still swinging."
   },
   {
    "number": 11,
@@ -108,7 +378,34 @@
    "colour": "over and over again.",
    "tries": "Let them have it.",
    "long": "A quarrel, or anything that is said and done over and over. It can be practice too, since that is also the same thing again and again.",
-   "helps": "Not this again."
+   "helps": "Not this again.",
+   "more": "Round and round it goes: the same quarrel about the same dishes. The rod is a bundle of sticks tied together, and some people call the card the Whip. It is also the card of practice, since scales on a piano are the same thing over and over too.",
+   "first": "An argument, or anything that keeps coming back.",
+   "second": "Again, and again after that.",
+   "pairs": [
+    {
+     "cards": [
+      11,
+      27
+     ],
+     "says": "The quarrel has moved into writing, where it lasts longer."
+    },
+    {
+     "cards": [
+      11,
+      18
+     ],
+     "says": "You are arguing with a friend, so it is worth mending."
+    },
+    {
+     "cards": [
+      26,
+      11
+     ],
+     "says": "You learn it the way everybody does, by doing it again."
+    }
+   ],
+   "apart": "The Birds chatter and are a bit nervous. With the Rod, somebody is cross."
   },
   {
    "number": 12,
@@ -118,7 +415,34 @@
    "colour": "talked about too much.",
    "tries": "Ring them up.",
    "long": "Talk: a phone call, gossip, two people chattering on a branch. It has some nerves in it as well.",
-   "helps": "Who said what?"
+   "helps": "Who said what?",
+   "more": "Two of something, talking. It is a phone call, a chat over the fence, news about somebody who is not in the room. There is a flutter in it, the feeling you have when you check your phone again. Most of the noise means nothing at all.",
+   "first": "A conversation. The next card says what it is like.",
+   "second": "People are talking about it, and possibly too much.",
+   "pairs": [
+    {
+     "cards": [
+      12,
+      20
+     ],
+     "says": "Everybody knows. It was said at a party."
+    },
+    {
+     "cards": [
+      12,
+      30
+     ],
+     "says": "A long quiet talk, with nobody in a rush."
+    },
+    {
+     "cards": [
+      16,
+      12
+     ],
+     "says": "You have told so many people about your plan that you have not begun it."
+    }
+   ],
+   "apart": "The Letter is one person writing with care. The Birds are two people talking at once."
   },
   {
    "number": 13,
@@ -128,7 +452,34 @@
    "colour": "brand new.",
    "tries": "Start very small.",
    "long": "Something small and new. It could be a child, a first try, or an idea nobody has spoiled yet.",
-   "helps": "Keep it simple."
+   "helps": "Keep it simple.",
+   "more": "Small, new and not very tidy. It could be a real child, the first page of something, or you on the first day, when you do not know where the cups are kept. It does not need to be good yet.",
+   "first": "A beginning.",
+   "second": "It is new, or small, or both. Be gentle with it.",
+   "pairs": [
+    {
+     "cards": [
+      13,
+      26
+     ],
+     "says": "You are learning something from the first page."
+    },
+    {
+     "cards": [
+      13,
+      21
+     ],
+     "says": "You have hardly started and there is a problem already. That is ordinary."
+    },
+    {
+     "cards": [
+      24,
+      13
+     ],
+     "says": "A new love, or an old one that feels new."
+    }
+   ],
+   "apart": "The Stork changes something that is already there. The Child is there for the first time."
   },
   {
    "number": 14,
@@ -138,7 +489,34 @@
    "colour": "and not quite honest.",
    "tries": "Check it twice.",
    "long": "Somebody clever is looking after themselves. That might be a trick, or it might be you, doing your job well. Check the small print.",
-   "helps": "Count your chickens."
+   "helps": "Count your chickens.",
+   "more": "Somebody is looking after number one. Sometimes that is a trick, and you should check the bill. Sometimes it is only a sharp person who is good at their job, and sometimes the fox is you. Many readers use this card for work.",
+   "first": "Something clever, by somebody clever.",
+   "second": "It is not all it says it is. Look again.",
+   "pairs": [
+    {
+     "cards": [
+      14,
+      34
+     ],
+     "says": "The price is wrong, and it is not a mistake."
+    },
+    {
+     "cards": [
+      14,
+      18
+     ],
+     "says": "It looks like a trick, and it is a friend planning a surprise."
+    },
+    {
+     "cards": [
+      27,
+      14
+     ],
+     "says": "There is a sentence in there that is doing something sneaky."
+    }
+   ],
+   "apart": "The Snake is after what it wants, and takes its time. The Fox is quick, and is gone before you count."
   },
   {
    "number": 15,
@@ -148,7 +526,34 @@
    "colour": "with real weight.",
    "tries": "Be big about it.",
    "long": "Strength, and somebody big: a boss, a parent, a friend you would want on your side. It protects, and it can also sit on you.",
-   "helps": "Is it on your side?"
+   "helps": "Is it on your side?",
+   "more": "Somebody large: a boss, a parent, a bank, or the friend who carries the heavy end of the sofa. A bear can stand in front of you or stand over you, and it matters which. It can be your own strength as well.",
+   "first": "Somebody with weight to throw about.",
+   "second": "It is strong, and people have to take notice of it.",
+   "pairs": [
+    {
+     "cards": [
+      15,
+      4
+     ],
+     "says": "The one at home that everybody leans on. Ask them how they are."
+    },
+    {
+     "cards": [
+      15,
+      11
+     ],
+     "says": "Somebody powerful, who does not let a thing go."
+    },
+    {
+     "cards": [
+      5,
+      15
+     ],
+     "says": "An old tie that can carry a great deal."
+    }
+   ],
+   "apart": "The Dog is your friend and stands beside you. The Bear is stronger than you are."
   },
   {
    "number": 16,
@@ -158,7 +563,34 @@
    "colour": "and worth wishing for.",
    "tries": "Pick a star. Follow it.",
    "long": "Hope, and a direction to go in. A lot of small lights add up to a map.",
-   "helps": "Pick one and follow it."
+   "helps": "Pick one and follow it.",
+   "more": "You look up, and there is something to steer by. It is a hope, a plan, a thing you would like to be good at. One star is a long way off and does nothing for you by itself. You still have to walk.",
+   "first": "A hope, or a direction.",
+   "second": "It is worth wanting, and it is not here yet.",
+   "pairs": [
+    {
+     "cards": [
+      16,
+      22
+     ],
+     "says": "You want two things and they are in different directions."
+    },
+    {
+     "cards": [
+      16,
+      35
+     ],
+     "says": "You have hoped for it for years, and you have not let go."
+    },
+    {
+     "cards": [
+      10,
+      16
+     ],
+     "says": "A sudden decision, taken for the sake of something better."
+    }
+   ],
+   "apart": "The Sun is shining on you now. The Stars are for finding the way at night."
   },
   {
    "number": 17,
@@ -168,7 +600,34 @@
    "colour": "already changing.",
    "tries": "Change one thing.",
    "long": "A change, usually for the better. A move, a new arrangement, things put back in a different order. Storks come back every year, so this one may too.",
-   "helps": "New nest, same bird."
+   "helps": "New nest, same bird.",
+   "more": "Things are being moved round. It can be a new home, a new job, a new way of doing Tuesdays. Storks go away and come back to the same nest, so this is a change that keeps something of the old.",
+   "first": "A change, usually one for the better.",
+   "second": "It is changing already, whether or not anybody has announced it.",
+   "pairs": [
+    {
+     "cards": [
+      17,
+      35
+     ],
+     "says": "You change something, and this time it stays changed."
+    },
+    {
+     "cards": [
+      17,
+      14
+     ],
+     "says": "Somebody tells you it is an improvement. For whom?"
+    },
+    {
+     "cards": [
+      10,
+      17
+     ],
+     "says": "You decided quickly, and you are allowed to decide again."
+    }
+   ],
+   "apart": "The Ship takes you away. The Stork brings you back to a nest that is a little different."
   },
   {
    "number": 18,
@@ -178,7 +637,34 @@
    "colour": "and you can trust it.",
    "tries": "Ask a friend.",
    "long": "A friend you can count on. If the card beside it is a hard one, this says who to ask for help.",
-   "helps": "It is already at the door."
+   "helps": "It is already at the door.",
+   "more": "A friend, and one of the good ones, who comes at three in the morning and does not mention it afterwards. It can be somebody who works with you, or an actual dog. When it lands next to a hard card, it says you have help.",
+   "first": "A friend. The next card shows what they are like at the moment.",
+   "second": "You can lean on it.",
+   "pairs": [
+    {
+     "cards": [
+      18,
+      6
+     ],
+     "says": "A friend is in a muddle and may not have said so."
+    },
+    {
+     "cards": [
+      18,
+      29
+     ],
+     "says": "A friend, and a certain lady has something to do with it."
+    },
+    {
+     "cards": [
+      33,
+      18
+     ],
+     "says": "The answer is a person. Ask them."
+    }
+   ],
+   "apart": "The Bear looks after you because it is big. The Dog does it because it likes you."
   },
   {
    "number": 19,
@@ -188,7 +674,34 @@
    "colour": "and a little cold.",
    "tries": "Stand back and look.",
    "long": "An office, a rule, a wall. You can see a long way from a tower, and it is lonely at the top.",
-   "helps": "Who has the key?"
+   "helps": "Who has the key?",
+   "more": "A tall building with a door that you have to be let in by: an office, a school, a council, a court. It can also be a person who has gone up there alone, to think or to sulk. You see a long way from the top and you hear very little.",
+   "first": "An office, or a rule, or somebody at a distance.",
+   "second": "It is proper and correct, and a little cold.",
+   "pairs": [
+    {
+     "cards": [
+      19,
+      27
+     ],
+     "says": "An official letter. They are always shorter than they look."
+    },
+    {
+     "cards": [
+      19,
+      23
+     ],
+     "says": "The office is wearing you down, a bit each day."
+    },
+    {
+     "cards": [
+      30,
+      19
+     ],
+     "says": "Peace and quiet, all by yourself, with the door shut."
+    }
+   ],
+   "apart": "The House is where you belong. The Tower is where you need an appointment."
   },
   {
    "number": 20,
@@ -198,7 +711,34 @@
    "colour": "out in the open.",
    "tries": "Go where people are.",
    "long": "Out among people: a party, a park, a meeting, everybody looking. What is in the garden is not a secret.",
-   "helps": "You might meet somebody."
+   "helps": "You might meet somebody.",
+   "more": "Everybody is there. It is a party, a market, a class, a page on the internet, any place where people can see you and you can see them. You may have to talk to somebody you do not know. That is what the fountain is for.",
+   "first": "People, and a place where they meet.",
+   "second": "It is out in the open, so do not count on it being private.",
+   "pairs": [
+    {
+     "cards": [
+      20,
+      25
+     ],
+     "says": "A wedding, a club, any party you have to sign up for."
+    },
+    {
+     "cards": [
+      20,
+      29
+     ],
+     "says": "A certain lady will be there, and the party is partly about her."
+    },
+    {
+     "cards": [
+      26,
+      20
+     ],
+     "says": "The secret is out."
+    }
+   ],
+   "apart": "The House is for the family. The Garden is for everybody."
   },
   {
    "number": 21,
@@ -208,7 +748,34 @@
    "colour": "and stuck for now.",
    "tries": "Go round it.",
    "long": "Something large is in the way. It is not against you. It is only a mountain, and there is usually a way round.",
-   "helps": "Pack a lunch."
+   "helps": "Pack a lunch.",
+   "more": "Here is a large thing, and it was here before you. It may be a form, a wall, a person who says no. Pushing does not move it. People do get to the other side of mountains, mostly by going round, and with lunch.",
+   "first": "An obstacle. The next card may show the way past it.",
+   "second": "It is stuck for now. That is a remark about now.",
+   "pairs": [
+    {
+     "cards": [
+      21,
+      33
+     ],
+     "says": "There is a certain way over it, and somebody already knows it."
+    },
+    {
+     "cards": [
+      21,
+      34
+     ],
+     "says": "The problem costs money."
+    },
+    {
+     "cards": [
+      27,
+      21
+     ],
+     "says": "Your letter is on somebody's desk, underneath another one."
+    }
+   ],
+   "apart": "The Cross goes with you wherever you go. The Mountain stays where it is, so you can leave it behind."
   },
   {
    "number": 22,
@@ -218,7 +785,34 @@
    "colour": "with two ways to go.",
    "tries": "Pick one, and go.",
    "long": "A choice between two ways. Standing at the fork for ever is a choice as well.",
-   "helps": "You can only walk one."
+   "helps": "You can only walk one.",
+   "more": "The path divides, and somebody has to choose. Often it is you. Both ways are real paths and people have walked them both, so there may be no wrong one. Standing at the fork is comfortable for about a day.",
+   "first": "A choice.",
+   "second": "There are two ways to do this, or two of them.",
+   "pairs": [
+    {
+     "cards": [
+      22,
+      6
+     ],
+     "says": "You cannot choose, because you do not know enough yet. Find out one thing."
+    },
+    {
+     "cards": [
+      22,
+      31
+     ],
+     "says": "Either way looks good. Some people find that harder."
+    },
+    {
+     "cards": [
+      25,
+      22
+     ],
+     "says": "A promise that could be taken two ways. Best to ask which was meant."
+    }
+   ],
+   "apart": "The Clouds are when you cannot see. At the Paths you can see very well, and that is the trouble."
   },
   {
    "number": 23,
@@ -228,7 +822,34 @@
    "colour": "a little less each day.",
    "tries": "Stop the small leak.",
    "long": "Something is wearing away a little at a time: money, sleep, patience. One mouse is easy to miss.",
-   "helps": "Where is the hole?"
+   "helps": "Where is the hole?",
+   "more": "It goes a nibble at a time: the money, the sleep, the good mood, the biscuits. No one bite is worth making a fuss about, which is how mice get away with it. It is the card of worry too, since a worry eats in the same way.",
+   "first": "A worry, or a small loss that keeps on.",
+   "second": "There is a little less of it each day.",
+   "pairs": [
+    {
+     "cards": [
+      23,
+      8
+     ],
+     "says": "You can stop worrying about that one. It is over."
+    },
+    {
+     "cards": [
+      23,
+      26
+     ],
+     "says": "You are worrying, and you have not told anybody."
+    },
+    {
+     "cards": [
+      34,
+      23
+     ],
+     "says": "Look at what leaves the bank by itself every month."
+    }
+   ],
+   "apart": "The Cross is one heavy weight. The Mice are forty light ones."
   },
   {
    "number": 24,
@@ -238,7 +859,34 @@
    "colour": "and close to your heart.",
    "tries": "Say it out loud.",
    "long": "Love, and whatever you do gladly. It is as simple as it looks.",
-   "helps": "You know who."
+   "helps": "You know who.",
+   "more": "Love, of any kind that you like: for a person, for a place, for making model boats. It is warm, and it is not very sensible, and it does not pretend otherwise. This is one of the simplest cards in the pack to read.",
+   "first": "Love, or the thing you love doing.",
+   "second": "It matters to you more than you have let on.",
+   "pairs": [
+    {
+     "cards": [
+      24,
+      11
+     ],
+     "says": "You love each other and you quarrel. Many people manage both."
+    },
+    {
+     "cards": [
+      24,
+      25
+     ],
+     "says": "Love, and a promise to go with it. Think of rings, or a mortgage."
+    },
+    {
+     "cards": [
+      19,
+      24
+     ],
+     "says": "You are fond of the place where you work. It does happen."
+    }
+   ],
+   "apart": "The Flowers are a nice thing to do. The Heart is why somebody did it."
   },
   {
    "number": 25,
@@ -248,7 +896,34 @@
    "colour": "with strings tied on.",
    "tries": "Keep your word.",
    "long": "A promise, a deal, a marriage, a contract. Anything with two sides that goes round and comes back.",
-   "helps": "Read it before you sign."
+   "helps": "Read it before you sign.",
+   "more": "Two sides, and something agreed between them. It is a marriage, a contract, a gym membership, or \"I'll do it if you do\". A ring goes round and has no end, so ask how you would get out of it, before you go in.",
+   "first": "A promise, or a deal.",
+   "second": "There are conditions, and it comes round again.",
+   "pairs": [
+    {
+     "cards": [
+      25,
+      10
+     ],
+     "says": "The agreement ends early."
+    },
+    {
+     "cards": [
+      25,
+      4
+     ],
+     "says": "A promise about the house, such as a lease, or whose turn it is."
+    },
+    {
+     "cards": [
+      15,
+      25
+     ],
+     "says": "Somebody powerful is on your side, on certain terms."
+    }
+   ],
+   "apart": "The Anchor stays because it is heavy. The Ring stays because you said so."
   },
   {
    "number": 26,
@@ -258,7 +933,34 @@
    "colour": "kept very quiet.",
    "tries": "Read up on it.",
    "long": "A secret, or something still to learn. The book is shut. Somebody knows what is in it, and it could be you if you study.",
-   "helps": "Turn the page."
+   "helps": "Turn the page.",
+   "more": "The book is shut. Something is in it that you do not know, and it may be a secret or it may only be a subject. The clasp on our book is closed and there is no lock on it. Somebody could open it.",
+   "first": "A secret, or something to study.",
+   "second": "It is being kept quiet.",
+   "pairs": [
+    {
+     "cards": [
+      26,
+      12
+     ],
+     "says": "A secret that people are talking about, so it will not be one for long."
+    },
+    {
+     "cards": [
+      26,
+      33
+     ],
+     "says": "Look it up. The answer is written down somewhere."
+    },
+    {
+     "cards": [
+      24,
+      26
+     ],
+     "says": "Somebody is fond of somebody and has not said so."
+    }
+   ],
+   "apart": "The Letter is meant for you to read. With the Book, you have to ask."
   },
   {
    "number": 27,
@@ -268,7 +970,34 @@
    "colour": "put down in writing.",
    "tries": "Write it down.",
    "long": "Something in writing: a letter, a form, a message, a bill. If it matters, get it on paper.",
-   "helps": "Have you answered it?"
+   "helps": "Have you answered it?",
+   "more": "Somebody put it in writing. It is a letter, a text, a bill, a certificate, the note on the fridge. Writing makes a thing smaller and more definite, and you can look at it again tomorrow. It may be that you are the one who should be writing.",
+   "first": "A message. The next card tells you what kind.",
+   "second": "It is written down, so it counts.",
+   "pairs": [
+    {
+     "cards": [
+      27,
+      19
+     ],
+     "says": "It comes from an office, and it calls you \"the customer\"."
+    },
+    {
+     "cards": [
+      27,
+      24
+     ],
+     "says": "Keep this one."
+    },
+    {
+     "cards": [
+      25,
+      27
+     ],
+     "says": "Get the promise on paper."
+    }
+   ],
+   "apart": "The Rider brings news and is gone. The Letter is still there in the morning."
   },
   {
    "number": 28,
@@ -278,7 +1007,34 @@
    "colour": "and he is part of it.",
    "tries": "Ask him.",
    "long": "A man in the story, or you, if you chose him. The cards around him say what he is busy with.",
-   "helps": "Hat on, ready to go."
+   "helps": "Hat on, ready to go.",
+   "more": "A man. He can be somebody you know, or you, if that is the card you chose. He tells you nothing by himself, so look at who he is standing next to. When you are not looking for a particular man, let him be whoever comes to mind first.",
+   "first": "A certain man. The next card says how he is, or what he is up to.",
+   "second": "He has a part in it.",
+   "pairs": [
+    {
+     "cards": [
+      28,
+      30
+     ],
+     "says": "He is calm, or he is older, or he is asleep in the chair."
+    },
+    {
+     "cards": [
+      28,
+      3
+     ],
+     "says": "He is far away, or he is thinking about going."
+    },
+    {
+     "cards": [
+      11,
+      28
+     ],
+     "says": "There is a quarrel, and he is in it. He may be why."
+    }
+   ],
+   "apart": "The Bear is somebody with power. The Gentleman is simply a man, and the cards beside him do the rest."
   },
   {
    "number": 29,
@@ -288,7 +1044,34 @@
    "colour": "and she is part of it.",
    "tries": "Ask her.",
    "long": "A woman in the story, or you, if you chose her. The cards around her say what she has on her mind.",
-   "helps": "She has seen all this before."
+   "helps": "She has seen all this before.",
+   "more": "A woman. She can be somebody you know, or you, if that is the card you chose. Like the Gentleman, she waits for the other cards to describe her. The rose in her hand is only a rose.",
+   "first": "A certain lady. The next card says how she is, or what she is thinking about.",
+   "second": "She has a part in it.",
+   "pairs": [
+    {
+     "cards": [
+      29,
+      16
+     ],
+     "says": "She has a plan, and it is a good one."
+    },
+    {
+     "cards": [
+      29,
+      23
+     ],
+     "says": "She is worn out, a bit more each week. Offer to do something."
+    },
+    {
+     "cards": [
+      1,
+      29
+     ],
+     "says": "There is news about her, or she is the one who tells you."
+    }
+   ],
+   "apart": "Some books read the Snake as a woman too, and a rival. We leave that out. The Lady is only a lady."
   },
   {
    "number": 30,
@@ -298,7 +1081,34 @@
    "colour": "in no hurry at all.",
    "tries": "Sit down for a while.",
    "long": "Peace, and the calm that comes with years. It asks you to slow down. Old books also see an older person here.",
-   "helps": "Sit for a while."
+   "helps": "Sit for a while.",
+   "more": "Quiet. It is the feeling after everybody has gone home, or of being old enough not to mind. Lilies take years to flower properly and they do not apologise for it. Sit down.",
+   "first": "Peace, or an older person.",
+   "second": "Without hurrying.",
+   "pairs": [
+    {
+     "cards": [
+      30,
+      12
+     ],
+     "says": "Peace and quiet, until the phone rings."
+    },
+    {
+     "cards": [
+      30,
+      5
+     ],
+     "says": "A calm that you have grown over a long time. It is hard to knock down."
+    },
+    {
+     "cards": [
+      22,
+      30
+     ],
+     "says": "There is a choice, and it can wait until after lunch."
+    }
+   ],
+   "apart": "The Tree takes a long time because it is growing. The Lilies take a long time because they are enjoying it."
   },
   {
    "number": 31,
@@ -308,7 +1118,34 @@
    "colour": "warm and bright.",
    "tries": "Get some sun on you.",
    "long": "The best day of the summer. Things go well, you have the energy, and you can see where you are going.",
-   "helps": "Go outside."
+   "helps": "Go outside.",
+   "more": "It is warm and bright, and you can see where you are going. Things work. You have the energy to do them, and people are in a better mood than usual. Do not look for the catch in this one. There is not always a catch.",
+   "first": "A good day, or a success.",
+   "second": "It goes well, and in plain sight.",
+   "pairs": [
+    {
+     "cards": [
+      31,
+      6
+     ],
+     "says": "It is a good day with one cloud in it."
+    },
+    {
+     "cards": [
+      31,
+      34
+     ],
+     "says": "It goes well, and it pays."
+    },
+    {
+     "cards": [
+      17,
+      31
+     ],
+     "says": "The change turns out to be a good idea."
+    }
+   ],
+   "apart": "The Clover is luck. The Sun is good weather, and you can plan a day around it."
   },
   {
    "number": 32,
@@ -318,7 +1155,34 @@
    "colour": "and people will notice.",
    "tries": "Sleep on it.",
    "long": "Feelings, and what other people think of you. In this pack the moon is about being noticed, and about what you notice at night.",
-   "helps": "Sleep on it."
+   "helps": "Sleep on it.",
+   "more": "What you feel, and what they say about you. The moon shines because something else is shining on it, and a good name works like that. It is a card for the evening, when things seem larger. They are often the right size again by breakfast.",
+   "first": "A feeling, or your good name.",
+   "second": "People notice.",
+   "pairs": [
+    {
+     "cards": [
+      32,
+      23
+     ],
+     "says": "You mind about it a little less every day."
+    },
+    {
+     "cards": [
+      32,
+      26
+     ],
+     "says": "You feel something, and you are keeping it to yourself."
+    },
+    {
+     "cards": [
+      35,
+      32
+     ],
+     "says": "You do your work steadily, and it has been seen."
+    }
+   ],
+   "apart": "The Heart is who you love. The Moon is how you feel about it at midnight."
   },
   {
    "number": 33,
@@ -328,7 +1192,34 @@
    "colour": "and that is certain.",
    "tries": "Try the obvious key.",
    "long": "It fits. An answer, a certainty, a door that opens. When it lands beside another card, take that card seriously.",
-   "helps": "Try the obvious one."
+   "helps": "Try the obvious one.",
+   "more": "Click. It fits, the door opens, and you wonder why you did not try it first. This is the card for a plain answer. When it comes second, it underlines the card before it.",
+   "first": "The answer.",
+   "second": "Yes. That one. Certainly.",
+   "pairs": [
+    {
+     "cards": [
+      33,
+      15
+     ],
+     "says": "Somebody big can open this door for you."
+    },
+    {
+     "cards": [
+      33,
+      22
+     ],
+     "says": "There are two answers and both of them work."
+    },
+    {
+     "cards": [
+      6,
+      33
+     ],
+     "says": "One thing is certain, which is that it is a muddle."
+    }
+   ],
+   "apart": "The Book has the answer inside and is shut. The Key is what you open it with."
   },
   {
    "number": 34,
@@ -338,7 +1229,34 @@
    "colour": "worth a good deal.",
    "tries": "Count it first.",
    "long": "Money, and plenty of something. Fish come in numbers, and they are hard to hold.",
-   "helps": "Count them first."
+   "helps": "Count them first.",
+   "more": "Money, mostly. It is also anything that comes in numbers and moves fast, such as customers, or orders, or things to do. A fish is slippery, and so is a payday. There are two on our card, swimming in different directions, one in and one out.",
+   "first": "Money, or plenty of something.",
+   "second": "It is worth something. You may not have noticed how much.",
+   "pairs": [
+    {
+     "cards": [
+      34,
+      10
+     ],
+     "says": "The money stops, or you stop spending it."
+    },
+    {
+     "cards": [
+      34,
+      4
+     ],
+     "says": "Money for the house, or money that the house is about to eat."
+    },
+    {
+     "cards": [
+      9,
+      34
+     ],
+     "says": "A generous present. Somebody saved up for it."
+    }
+   ],
+   "apart": "The Bear can be money too, the kind that sits in a bank and grows. The Fish are the kind that swims through your hands."
   },
   {
    "number": 35,
@@ -348,7 +1266,34 @@
    "colour": "and here to stay.",
    "tries": "Hold on.",
    "long": "Something that holds. Steady work, a place to stay, a hope you keep. In the old game this is the card that wins.",
-   "helps": "Do not let go."
+   "helps": "Do not let go.",
+   "more": "It holds. It is the job you have done for years, the place you always go back to, the friend whose number you know by heart. In the board game this was the card that won. An anchor is a fine thing to have, unless you were hoping to sail today.",
+   "first": "Something steady, and often your work.",
+   "second": "It is staying where it is.",
+   "pairs": [
+    {
+     "cards": [
+      35,
+      14
+     ],
+     "says": "Steady work, and somebody there is not being straight with you."
+    },
+    {
+     "cards": [
+      35,
+      3
+     ],
+     "says": "The work is a long way off, or it takes you a long way."
+    },
+    {
+     "cards": [
+      18,
+      35
+     ],
+     "says": "A friend for life."
+    }
+   ],
+   "apart": "The Mountain keeps you from going on. The Anchor keeps you from drifting off."
   },
   {
    "number": 36,
@@ -358,7 +1303,34 @@
    "colour": "and it weighs on you.",
    "tries": "Put it down a minute.",
    "long": "A load you have to carry for now. It is the last card in the pack and the heaviest one, so look for who could help.",
-   "helps": "Put it down a minute."
+   "helps": "Put it down a minute.",
+   "more": "This one is heavy, and it is yours for the time being. It can be a duty, a sadness, somebody who needs looking after. It is the last card in the pack and in the old game it was one step too far. A cross like this one is also what some people hold on to.",
+   "first": "A burden. The next card may show who can take the other end.",
+   "second": "It weighs on you.",
+   "pairs": [
+    {
+     "cards": [
+      36,
+      18
+     ],
+     "says": "It is a heavy load, and a friend has hold of the other side."
+    },
+    {
+     "cards": [
+      36,
+      17
+     ],
+     "says": "It is getting lighter already."
+    },
+    {
+     "cards": [
+      26,
+      36
+     ],
+     "says": "You know something and you would rather not."
+    }
+   ],
+   "apart": "The Mice are small and many. The Cross is one thing, and you know exactly what it is."
   }
  ],
  "places": [

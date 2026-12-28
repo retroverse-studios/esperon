@@ -1,0 +1,328 @@
+# The longer words, for the book and for each card's own page. The short ones come from the cartridge (tools/words.py).
+# For each card, in this order: its number, more about it, what it does first (1>), what it does second (2>),
+# three pairs (first card, second card | what that could be), and the card it is easily mixed up with (=).
+# The words are ours, and follow the usual meanings. Nothing here says what will happen.
+
+1
+The Rider is the knock at the door, the phone lighting up, the neighbour who has just heard. What he brings is small and quick, and it is new to you. He does not decide anything. He tells you, and off he goes.
+1> Some news. The card after him says what it is about.
+2> It is on the move, and it is coming your way.
+1 9 | Somebody is pleased to be the one telling you.
+1 23 | You hear from somebody a little less than you used to.
+34 1 | A refund, or the money you lent in March.
+= The Letter is news as well, but you can keep a letter in a drawer. The Rider says it out loud.
+
+2
+This is luck of the everyday size: a parking space, the last loaf, a shower that stops as you step out. It costs nothing and it does not wait. Nobody retires on a clover.
+1> A small chance. Look at the next card to see where it is lying.
+2> It goes a bit better than it had any right to.
+2 25 | An offer with conditions. It is still an offer, so read them.
+2 13 | The first go comes off, which is no promise about the second.
+21 2 | The thing in your way turns out to have a gate in it.
+= The Sun is a whole good day. The Clover is five good minutes.
+
+3
+Somebody is going somewhere, or something is coming from a long way off. It can be a holiday, a move, a parcel, or a person you miss. Ships are slow, and you cannot see the other side from the beach.
+1> A journey, or a wish for one.
+2> It is far away, in miles or in time.
+3 6 | You want to go. You have not worked out where, or why.
+3 4 | The trip is a visit home.
+18 3 | A friend who lives a long way away. You could ring.
+= The Rider is quick and close. The Ship is slow and far.
+
+4
+Your own front door, and whatever is behind it: the family, the flat, the chair that is yours. It is where you are when you do not have to be polite. It can also be a business, if the business feels like a family.
+1> Home, or the people in it.
+2> It is close, familiar, and yours to look after.
+4 12 | Everybody at home has an opinion about it.
+4 17 | You are moving, or moving the furniture, which is how it starts.
+19 4 | You work at the kitchen table.
+= The Tower is a building with rules. The House is a building with slippers.
+
+5
+Anything that took years: a friendship, a trade, a family, a garden. It has roots, so it does not move, and it can stand a bad winter. If you are in a hurry, this is an annoying card to get.
+1> Something with a long history. Ask how it began.
+2> Slowly. It is happening, and you will not catch it happening.
+5 24 | An old love, of a person or a place or a football club.
+5 10 | Something long established is being cut back. Trees often grow again.
+13 5 | You have started. The next part is mostly waiting and watering.
+= The Anchor holds on. The Tree grows.
+
+6
+You are in the middle of it and you cannot see the edges. Somebody has not told you something, or you have been told four things that do not match. On our card one cloud is light and the other is dark, so it could go either way.
+1> A muddle. The next card says what it is about, or who made it.
+2> Nobody is sure about this, and that includes whoever sounds sure.
+6 27 | An email that makes less sense each time you read it. Ask them.
+6 31 | It was confusing, and it is clearing up.
+33 6 | You have an answer, and you are not certain it goes with this question.
+= The Mountain stands in your way where you can see it. With the Clouds, you cannot tell what is in your way.
+
+7
+You want it, and some part of you has already started making excuses. It can also be somebody clever who takes the long way round to say what they are after. Snakes are not wicked. They are only hard to read.
+1> A temptation, or somebody who is good at them.
+2> There is more to it, and it has not been mentioned.
+7 34 | A bargain. Ask yourself what the catch is, and then ask the seller.
+7 26 | Something you want, and have told nobody about.
+9 7 | A present from somebody who would like something back.
+= The Fox tricks you. The Snake lets you talk yourself into it.
+
+8
+This is the card people do not like to turn over. It means that something has finished: a job, a lease, a quarrel, a habit you were tired of. It does not mean that anybody is going to die, and no card does. Our coffin has flowers on it, because an ending can be a kindness.
+1> Something is over. The next card says what, or what comes with it.
+2> Finished. You can stop carrying it about.
+8 13 | One thing ends and a small new one is already there.
+8 6 | It might be over. Nobody has quite said so.
+11 8 | The argument has finished. Do not go back in to win it.
+= The Scythe is the moment of the cut. The Coffin is the quiet afterwards.
+
+9
+Something nice, on purpose: a bunch of flowers, a thank-you, a seat saved for you. It is a card with good manners. It is small, and people remember it for years.
+1> A kindness. The next card shows who it is from, or how it is wrapped.
+2> It is meant kindly, whatever else it is.
+9 1 | An invitation is on its way, and you may need to find a clean shirt.
+9 14 | Flattery. Enjoy it, and count your change.
+36 9 | It is hard work, and somebody has noticed and is being kind about it.
+= The Heart is love. The Flowers are good manners, and sometimes the one leads to the other.
+
+10
+Quick and sharp, and it cannot be put back. It can be a decision, a haircut, a job that ends on a Friday, or the moment you finally say no. There is wheat lying beside our scythe, because it is a tool for bringing the harvest in.
+1> A decision, taken fast.
+2> It stops sooner than you thought it would.
+10 33 | You have decided, and you are sure about it.
+10 11 | One sharp word, and now there is a row.
+3 10 | The trip is cut short, or it is only a weekend after all.
+= The Coffin is an ending that has settled. The Scythe is still swinging.
+
+11
+Round and round it goes: the same quarrel about the same dishes. The rod is a bundle of sticks tied together, and some people call the card the Whip. It is also the card of practice, since scales on a piano are the same thing over and over too.
+1> An argument, or anything that keeps coming back.
+2> Again, and again after that.
+11 27 | The quarrel has moved into writing, where it lasts longer.
+11 18 | You are arguing with a friend, so it is worth mending.
+26 11 | You learn it the way everybody does, by doing it again.
+= The Birds chatter and are a bit nervous. With the Rod, somebody is cross.
+
+12
+Two of something, talking. It is a phone call, a chat over the fence, news about somebody who is not in the room. There is a flutter in it, the feeling you have when you check your phone again. Most of the noise means nothing at all.
+1> A conversation. The next card says what it is like.
+2> People are talking about it, and possibly too much.
+12 20 | Everybody knows. It was said at a party.
+12 30 | A long quiet talk, with nobody in a rush.
+16 12 | You have told so many people about your plan that you have not begun it.
+= The Letter is one person writing with care. The Birds are two people talking at once.
+
+13
+Small, new and not very tidy. It could be a real child, the first page of something, or you on the first day, when you do not know where the cups are kept. It does not need to be good yet.
+1> A beginning.
+2> It is new, or small, or both. Be gentle with it.
+13 26 | You are learning something from the first page.
+13 21 | You have hardly started and there is a problem already. That is ordinary.
+24 13 | A new love, or an old one that feels new.
+= The Stork changes something that is already there. The Child is there for the first time.
+
+14
+Somebody is looking after number one. Sometimes that is a trick, and you should check the bill. Sometimes it is only a sharp person who is good at their job, and sometimes the fox is you. Many readers use this card for work.
+1> Something clever, by somebody clever.
+2> It is not all it says it is. Look again.
+14 34 | The price is wrong, and it is not a mistake.
+14 18 | It looks like a trick, and it is a friend planning a surprise.
+27 14 | There is a sentence in there that is doing something sneaky.
+= The Snake is after what it wants, and takes its time. The Fox is quick, and is gone before you count.
+
+15
+Somebody large: a boss, a parent, a bank, or the friend who carries the heavy end of the sofa. A bear can stand in front of you or stand over you, and it matters which. It can be your own strength as well.
+1> Somebody with weight to throw about.
+2> It is strong, and people have to take notice of it.
+15 4 | The one at home that everybody leans on. Ask them how they are.
+15 11 | Somebody powerful, who does not let a thing go.
+5 15 | An old tie that can carry a great deal.
+= The Dog is your friend and stands beside you. The Bear is stronger than you are.
+
+16
+You look up, and there is something to steer by. It is a hope, a plan, a thing you would like to be good at. One star is a long way off and does nothing for you by itself. You still have to walk.
+1> A hope, or a direction.
+2> It is worth wanting, and it is not here yet.
+16 22 | You want two things and they are in different directions.
+16 35 | You have hoped for it for years, and you have not let go.
+10 16 | A sudden decision, taken for the sake of something better.
+= The Sun is shining on you now. The Stars are for finding the way at night.
+
+17
+Things are being moved round. It can be a new home, a new job, a new way of doing Tuesdays. Storks go away and come back to the same nest, so this is a change that keeps something of the old.
+1> A change, usually one for the better.
+2> It is changing already, whether or not anybody has announced it.
+17 35 | You change something, and this time it stays changed.
+17 14 | Somebody tells you it is an improvement. For whom?
+10 17 | You decided quickly, and you are allowed to decide again.
+= The Ship takes you away. The Stork brings you back to a nest that is a little different.
+
+18
+A friend, and one of the good ones, who comes at three in the morning and does not mention it afterwards. It can be somebody who works with you, or an actual dog. When it lands next to a hard card, it says you have help.
+1> A friend. The next card shows what they are like at the moment.
+2> You can lean on it.
+18 6 | A friend is in a muddle and may not have said so.
+18 29 | A friend, and a certain lady has something to do with it.
+33 18 | The answer is a person. Ask them.
+= The Bear looks after you because it is big. The Dog does it because it likes you.
+
+19
+A tall building with a door that you have to be let in by: an office, a school, a council, a court. It can also be a person who has gone up there alone, to think or to sulk. You see a long way from the top and you hear very little.
+1> An office, or a rule, or somebody at a distance.
+2> It is proper and correct, and a little cold.
+19 27 | An official letter. They are always shorter than they look.
+19 23 | The office is wearing you down, a bit each day.
+30 19 | Peace and quiet, all by yourself, with the door shut.
+= The House is where you belong. The Tower is where you need an appointment.
+
+20
+Everybody is there. It is a party, a market, a class, a page on the internet, any place where people can see you and you can see them. You may have to talk to somebody you do not know. That is what the fountain is for.
+1> People, and a place where they meet.
+2> It is out in the open, so do not count on it being private.
+20 25 | A wedding, a club, any party you have to sign up for.
+20 29 | A certain lady will be there, and the party is partly about her.
+26 20 | The secret is out.
+= The House is for the family. The Garden is for everybody.
+
+21
+Here is a large thing, and it was here before you. It may be a form, a wall, a person who says no. Pushing does not move it. People do get to the other side of mountains, mostly by going round, and with lunch.
+1> An obstacle. The next card may show the way past it.
+2> It is stuck for now. That is a remark about now.
+21 33 | There is a certain way over it, and somebody already knows it.
+21 34 | The problem costs money.
+27 21 | Your letter is on somebody's desk, underneath another one.
+= The Cross goes with you wherever you go. The Mountain stays where it is, so you can leave it behind.
+
+22
+The path divides, and somebody has to choose. Often it is you. Both ways are real paths and people have walked them both, so there may be no wrong one. Standing at the fork is comfortable for about a day.
+1> A choice.
+2> There are two ways to do this, or two of them.
+22 6 | You cannot choose, because you do not know enough yet. Find out one thing.
+22 31 | Either way looks good. Some people find that harder.
+25 22 | A promise that could be taken two ways. Best to ask which was meant.
+= The Clouds are when you cannot see. At the Paths you can see very well, and that is the trouble.
+
+23
+It goes a nibble at a time: the money, the sleep, the good mood, the biscuits. No one bite is worth making a fuss about, which is how mice get away with it. It is the card of worry too, since a worry eats in the same way.
+1> A worry, or a small loss that keeps on.
+2> There is a little less of it each day.
+23 8 | You can stop worrying about that one. It is over.
+23 26 | You are worrying, and you have not told anybody.
+34 23 | Look at what leaves the bank by itself every month.
+= The Cross is one heavy weight. The Mice are forty light ones.
+
+24
+Love, of any kind that you like: for a person, for a place, for making model boats. It is warm, and it is not very sensible, and it does not pretend otherwise. This is one of the simplest cards in the pack to read.
+1> Love, or the thing you love doing.
+2> It matters to you more than you have let on.
+24 11 | You love each other and you quarrel. Many people manage both.
+24 25 | Love, and a promise to go with it. Think of rings, or a mortgage.
+19 24 | You are fond of the place where you work. It does happen.
+= The Flowers are a nice thing to do. The Heart is why somebody did it.
+
+25
+Two sides, and something agreed between them. It is a marriage, a contract, a gym membership, or "I'll do it if you do". A ring goes round and has no end, so ask how you would get out of it, before you go in.
+1> A promise, or a deal.
+2> There are conditions, and it comes round again.
+25 10 | The agreement ends early.
+25 4 | A promise about the house, such as a lease, or whose turn it is.
+15 25 | Somebody powerful is on your side, on certain terms.
+= The Anchor stays because it is heavy. The Ring stays because you said so.
+
+26
+The book is shut. Something is in it that you do not know, and it may be a secret or it may only be a subject. The clasp on our book is closed and there is no lock on it. Somebody could open it.
+1> A secret, or something to study.
+2> It is being kept quiet.
+26 12 | A secret that people are talking about, so it will not be one for long.
+26 33 | Look it up. The answer is written down somewhere.
+24 26 | Somebody is fond of somebody and has not said so.
+= The Letter is meant for you to read. With the Book, you have to ask.
+
+27
+Somebody put it in writing. It is a letter, a text, a bill, a certificate, the note on the fridge. Writing makes a thing smaller and more definite, and you can look at it again tomorrow. It may be that you are the one who should be writing.
+1> A message. The next card tells you what kind.
+2> It is written down, so it counts.
+27 19 | It comes from an office, and it calls you "the customer".
+27 24 | Keep this one.
+25 27 | Get the promise on paper.
+= The Rider brings news and is gone. The Letter is still there in the morning.
+
+28
+A man. He can be somebody you know, or you, if that is the card you chose. He tells you nothing by himself, so look at who he is standing next to. When you are not looking for a particular man, let him be whoever comes to mind first.
+1> A certain man. The next card says how he is, or what he is up to.
+2> He has a part in it.
+28 30 | He is calm, or he is older, or he is asleep in the chair.
+28 3 | He is far away, or he is thinking about going.
+11 28 | There is a quarrel, and he is in it. He may be why.
+= The Bear is somebody with power. The Gentleman is simply a man, and the cards beside him do the rest.
+
+29
+A woman. She can be somebody you know, or you, if that is the card you chose. Like the Gentleman, she waits for the other cards to describe her. The rose in her hand is only a rose.
+1> A certain lady. The next card says how she is, or what she is thinking about.
+2> She has a part in it.
+29 16 | She has a plan, and it is a good one.
+29 23 | She is worn out, a bit more each week. Offer to do something.
+1 29 | There is news about her, or she is the one who tells you.
+= Some books read the Snake as a woman too, and a rival. We leave that out. The Lady is only a lady.
+
+30
+Quiet. It is the feeling after everybody has gone home, or of being old enough not to mind. Lilies take years to flower properly and they do not apologise for it. Sit down.
+1> Peace, or an older person.
+2> Without hurrying.
+30 12 | Peace and quiet, until the phone rings.
+30 5 | A calm that you have grown over a long time. It is hard to knock down.
+22 30 | There is a choice, and it can wait until after lunch.
+= The Tree takes a long time because it is growing. The Lilies take a long time because they are enjoying it.
+
+31
+It is warm and bright, and you can see where you are going. Things work. You have the energy to do them, and people are in a better mood than usual. Do not look for the catch in this one. There is not always a catch.
+1> A good day, or a success.
+2> It goes well, and in plain sight.
+31 6 | It is a good day with one cloud in it.
+31 34 | It goes well, and it pays.
+17 31 | The change turns out to be a good idea.
+= The Clover is luck. The Sun is good weather, and you can plan a day around it.
+
+32
+What you feel, and what they say about you. The moon shines because something else is shining on it, and a good name works like that. It is a card for the evening, when things seem larger. They are often the right size again by breakfast.
+1> A feeling, or your good name.
+2> People notice.
+32 23 | You mind about it a little less every day.
+32 26 | You feel something, and you are keeping it to yourself.
+35 32 | You do your work steadily, and it has been seen.
+= The Heart is who you love. The Moon is how you feel about it at midnight.
+
+33
+Click. It fits, the door opens, and you wonder why you did not try it first. This is the card for a plain answer. When it comes second, it underlines the card before it.
+1> The answer.
+2> Yes. That one. Certainly.
+33 15 | Somebody big can open this door for you.
+33 22 | There are two answers and both of them work.
+6 33 | One thing is certain, which is that it is a muddle.
+= The Book has the answer inside and is shut. The Key is what you open it with.
+
+34
+Money, mostly. It is also anything that comes in numbers and moves fast, such as customers, or orders, or things to do. A fish is slippery, and so is a payday. There are two on our card, swimming in different directions, one in and one out.
+1> Money, or plenty of something.
+2> It is worth something. You may not have noticed how much.
+34 10 | The money stops, or you stop spending it.
+34 4 | Money for the house, or money that the house is about to eat.
+9 34 | A generous present. Somebody saved up for it.
+= The Bear can be money too, the kind that sits in a bank and grows. The Fish are the kind that swims through your hands.
+
+35
+It holds. It is the job you have done for years, the place you always go back to, the friend whose number you know by heart. In the board game this was the card that won. An anchor is a fine thing to have, unless you were hoping to sail today.
+1> Something steady, and often your work.
+2> It is staying where it is.
+35 14 | Steady work, and somebody there is not being straight with you.
+35 3 | The work is a long way off, or it takes you a long way.
+18 35 | A friend for life.
+= The Mountain keeps you from going on. The Anchor keeps you from drifting off.
+
+36
+This one is heavy, and it is yours for the time being. It can be a duty, a sadness, somebody who needs looking after. It is the last card in the pack and in the old game it was one step too far. A cross like this one is also what some people hold on to.
+1> A burden. The next card may show who can take the other end.
+2> It weighs on you.
+36 18 | It is a heavy load, and a friend has hold of the other side.
+36 17 | It is getting lighter already.
+26 36 | You know something and you would rather not.
+= The Mice are small and many. The Cross is one thing, and you know exactly what it is.

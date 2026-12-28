@@ -73,6 +73,15 @@ export function Front({ question, ask, choose, list, shelf }: {
         <p>Each card has a page, with what it means and what it does to the card before it. <a href="#cards">Browse all 36</a>.</p>
       </section>
 
+      <section className="volume">
+        <a href="./esperon-book.pdf"><img src="./art/book.webp" width="1400" height="993" alt="The book open at the Fox: the painting fills the left page, and what the card means is on the right" loading="lazy" /></a>
+        <div>
+          <h2>A beginner’s book</h2>
+          <p>It starts from nothing: what the cards are, how to read a pair, what to ask, and one reading from start to finish. Then every card has its painting on one page and its words on the other, with three pairs explained.</p>
+          <p><a href="./esperon-book.pdf">Get the book</a>, free, as a PDF. It has 96 pages of A5, and is 6 MB.</p>
+        </div>
+      </section>
+
       <section className="old">
         <h2>They were a board game first</h2>
         <div>

@@ -19,3 +19,9 @@ How the big ESPERON came about: what was asked for, what was built, what was sen
 **The table, the same evening.** The front page is the idea itself: two cards and the sentence they make. Tap one and it changes. The pack is face down in a fan, as ARCANON's is, and the first card starts a sentence that the second one finishes. The table is the pale blue from the Moon and the Stars, so that the cream cards and the green backs both stand out from it. The large type is IM Fell, cut from types of the 1600s, because the cards look like old prints.
 
 A link is scrambled afresh each time it is made, so two links can hold one reading. The page compares what is in them to know whether a reading is saved already.
+
+**The book, the same night.** Michael asked for a book to download, for beginners, and said yes to starting on it. A5 is nearly the shape of the cards, so each painting fills a page, and its words are on the page facing it.
+
+- **What a beginner lacks.** The booklet of the cartridge says what each card means. It does not say what to do when a pair makes no sense, which happens straight away. So the book has a page for that, and one about the cards that look bad. Each card has three pairs put into plain words, and says which other card it gets mixed up with.
+- **One reading, told twice.** Somebody asks about a spare room, and somebody else with a shop is dealt the same nine cards. The two stories have nothing in common. That shows better than an explanation whose work a reading is.
+- **Found by looking.** The first draft gave the booklet's paragraph and then a new one that said the same thing. It told people to look for the number on the card, and our painted cards have none. It also said to think before turning the page, with the answer on the page opposite.

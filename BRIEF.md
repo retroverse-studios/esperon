@@ -28,7 +28,7 @@ Thirty-six cards with one plain picture each: a ship, a key, a fox, a letter. A 
 1. The look, then the 36 paintings.
 2. The rules, checked against the cartridge's own. **Built.**
 3. The table, and a front page. **Built,** 2026-12-28, with all 36 to browse, your own cards, saved readings, and a reading to print.
-4. The longer words, and the book.
+4. The longer words, and the book. **Built,** 2026-12-28. 96 pages of A5, with each painting facing its words.
 5. The dice game.
 6. The pack to print.
 
