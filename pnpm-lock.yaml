@@ -14,6 +14,9 @@ importers:
       '@fontsource/alegreya-sans':
         specifier: ^5.3.1
         version: 5.3.1
+      '@fontsource/im-fell-dw-pica':
+        specifier: ^6.0.0
+        version: 6.0.0
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -47,6 +50,9 @@ packages:
 
   '@fontsource/alegreya@6.0.1':
     resolution: {integrity: sha512-VJKJb6D4/w0E3B+3AUp1v6Zvb3/eNXjYjoehU+7F6NBoC4cJCOgCVxI6LU6uzu6mHk0UjhHjUq1BAY5IWrAoKg==}
+
+  '@fontsource/im-fell-dw-pica@6.0.0':
+    resolution: {integrity: sha512-zgGmEx/P9umhZpGGWzfGpbjh5RqrZWax5NBgnXAMxMyKjUe3YhijBq6a1VR3xrv/SYI+zn3ME6xRl9Pa9iNy3g==}
 
   '@jridgewell/resolve-uri@3.1.3':
     resolution: {integrity: sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g==}
@@ -605,6 +611,8 @@ snapshots:
   '@fontsource/alegreya-sans@5.3.1': {}
 
   '@fontsource/alegreya@6.0.1': {}
+
+  '@fontsource/im-fell-dw-pica@6.0.0': {}
 
   '@jridgewell/resolve-uri@3.1.3': {}
 
