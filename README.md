@@ -4,6 +4,8 @@ Thirty-six cards with one plain picture each, to read in pairs, in a browser. It
 
 **Status, 2026-12-28:** just begun. There is a [brief](BRIEF.md), and three looks for the painted pack are on trial.
 
+![The Ship, the Fox, the Letter and the Lady, as an old print, a sailor's tattoo and carved wood](art/trials/looks.jpg)
+
 The meanings belong to a tradition that grew up in the 1800s, and there is no scientific evidence that cards tell anybody anything. It is for fun, and nothing here predicts anything.
 
 ## Who made this, and how
