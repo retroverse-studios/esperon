@@ -263,7 +263,7 @@ def pdf(text, out):
         # Chrome shrinks the whole book if anything sticks out at the side, and then a painting no longer reaches the edge
         subprocess.run(["pdftoppm", "-r", "100", "-f", str(PAGE(6) - 1), "-l", str(PAGE(6) - 1), "-png", "-singlefile", new, tmp + "/edge"], check=True)
         edge = Image.open(tmp + "/edge.png").convert("RGB")
-        if min(edge.getpixel((edge.width - 4, edge.height // 2))[2], edge.getpixel((edge.width // 2, edge.height - 4))[2]) > 245:
+        if max(edge.getpixel((edge.width - 4, edge.height // 2))[2], edge.getpixel((edge.width // 2, edge.height - 4))[2]) > 245:
             sys.exit("The paintings do not reach the edge of the page: something sticks out")
         book = PdfWriter(clone_from=PdfReader(new))
         book.page_layout = "/TwoPageRight"          # opens as a book: the cover, and then two pages at a time
