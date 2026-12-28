@@ -25,3 +25,10 @@ A link is scrambled afresh each time it is made, so two links can hold one readi
 - **What a beginner lacks.** The booklet of the cartridge says what each card means. It does not say what to do when a pair makes no sense, which happens straight away. So the book has a page for that, and one about the cards that look bad. Each card has three pairs put into plain words, and says which other card it gets mixed up with.
 - **One reading, told twice.** Somebody asks about a spare room, and somebody else with a shop is dealt the same nine cards. The two stories have nothing in common. That shows better than an explanation whose work a reading is.
 - **Found by looking.** The first draft gave the booklet's paragraph and then a new one that said the same thing. It told people to look for the number on the card, and our painted cards have none. It also said to think before turning the page, with the answer on the page opposite.
+
+**The dice game, and the pack.** Michael said to finish ESPERON before ARCANON's book, so these two followed the same night.
+
+- **The rules** are the cartridge's. The test for the cartridge has the rules written out again in Python, so that Python now plays 60 whole games for this page's tests as well, and the two have to agree after every throw. For three and four players there is nothing to compare with, so the tests count the marks instead: none may be lost or made.
+- **Seats.** The cartridge has you against ESPERON, or two people. Here there are four seats, and each is a person, ESPERON or nobody. The counters have the four suits of playing cards on them, so that they differ in shape as well as in colour.
+- **No button to say "I have read it".** What each player did last stays beside their name. When ESPERON has moved, you can read it before you throw.
+- **The pack.** The paintings have no numbers and the game needs them, so the printed cards have the number and the name under the picture, and a small die with what the card does. Two of the four extra cards had lost their last lines at the cut, and nobody would have known until the paper was cut. The program now looks at the foot of those cards and stops.

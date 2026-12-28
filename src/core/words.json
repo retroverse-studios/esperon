@@ -35,7 +35,12 @@
      "says": "A refund, or the money you lent in March."
     }
    ],
-   "apart": "The Letter is news as well, but you can keep a letter in a drawer. The Rider says it out loud."
+   "apart": "The Letter is news as well, but you can keep a letter in a drawer. The Rider says it out loud.",
+   "game": {
+    "says": "News is on its way.",
+    "pay": 0,
+    "go": null
+   }
   },
   {
    "number": 2,
@@ -72,7 +77,12 @@
      "says": "The thing in your way turns out to have a gate in it."
     }
    ],
-   "apart": "The Sun is a whole good day. The Clover is five good minutes."
+   "apart": "The Sun is a whole good day. The Clover is five good minutes.",
+   "game": {
+    "says": "A little luck.",
+    "pay": 0,
+    "go": null
+   }
   },
   {
    "number": 3,
@@ -109,7 +119,12 @@
      "says": "A friend who lives a long way away. You could ring."
     }
    ],
-   "apart": "The Rider is quick and close. The Ship is slow and far."
+   "apart": "The Rider is quick and close. The Ship is slow and far.",
+   "game": {
+    "says": "A fair wind. Sail on to the Birds, 12.",
+    "pay": 0,
+    "go": 12
+   }
   },
   {
    "number": 4,
@@ -146,7 +161,12 @@
      "says": "You work at the kitchen table."
     }
    ],
-   "apart": "The Tower is a building with rules. The House is a building with slippers."
+   "apart": "The Tower is a building with rules. The House is a building with slippers.",
+   "game": {
+    "says": "The roof leaks. Pay 2.",
+    "pay": -2,
+    "go": null
+   }
   },
   {
    "number": 5,
@@ -183,7 +203,12 @@
      "says": "You have started. The next part is mostly waiting and watering."
     }
    ],
-   "apart": "The Anchor holds on. The Tree grows."
+   "apart": "The Anchor holds on. The Tree grows.",
+   "game": {
+    "says": "Sit in the shade for a minute.",
+    "pay": 0,
+    "go": null
+   }
   },
   {
    "number": 6,
@@ -220,7 +245,12 @@
      "says": "You have an answer, and you are not certain it goes with this question."
     }
    ],
-   "apart": "The Mountain stands in your way where you can see it. With the Clouds, you cannot tell what is in your way."
+   "apart": "The Mountain stands in your way where you can see it. With the Clouds, you cannot tell what is in your way.",
+   "game": {
+    "says": "Lost in the fog. Back to the Clover, 2.",
+    "pay": 0,
+    "go": 2
+   }
   },
   {
    "number": 7,
@@ -257,7 +287,12 @@
      "says": "A present from somebody who would like something back."
     }
    ],
-   "apart": "The Fox tricks you. The Snake lets you talk yourself into it."
+   "apart": "The Fox tricks you. The Snake lets you talk yourself into it.",
+   "game": {
+    "says": "It bites. Pay 3.",
+    "pay": -3,
+    "go": null
+   }
   },
   {
    "number": 8,
@@ -294,7 +329,12 @@
      "says": "The argument has finished. Do not go back in to win it."
     }
    ],
-   "apart": "The Scythe is the moment of the cut. The Coffin is the quiet afterwards."
+   "apart": "The Scythe is the moment of the cut. The Coffin is the quiet afterwards.",
+   "game": {
+    "says": "Wait here.",
+    "pay": 0,
+    "go": "wait"
+   }
   },
   {
    "number": 9,
@@ -331,7 +371,12 @@
      "says": "It is hard work, and somebody has noticed and is being kind about it."
     }
    ],
-   "apart": "The Heart is love. The Flowers are good manners, and sometimes the one leads to the other."
+   "apart": "The Heart is love. The Flowers are good manners, and sometimes the one leads to the other.",
+   "game": {
+    "says": "They are for you.",
+    "pay": 0,
+    "go": null
+   }
   },
   {
    "number": 10,
@@ -368,7 +413,12 @@
      "says": "The trip is cut short, or it is only a weekend after all."
     }
    ],
-   "apart": "The Coffin is an ending that has settled. The Scythe is still swinging."
+   "apart": "The Coffin is an ending that has settled. The Scythe is still swinging.",
+   "game": {
+    "says": "Mind your toes.",
+    "pay": 0,
+    "go": null
+   }
   },
   {
    "number": 11,
@@ -405,7 +455,12 @@
      "says": "You learn it the way everybody does, by doing it again."
     }
    ],
-   "apart": "The Birds chatter and are a bit nervous. With the Rod, somebody is cross."
+   "apart": "The Birds chatter and are a bit nervous. With the Rod, somebody is cross.",
+   "game": {
+    "says": "Pay 2, and go on to the Child, 13.",
+    "pay": -2,
+    "go": 13
+   }
   },
   {
    "number": 12,
@@ -442,7 +497,12 @@
      "says": "You have told so many people about your plan that you have not begun it."
     }
    ],
-   "apart": "The Letter is one person writing with care. The Birds are two people talking at once."
+   "apart": "The Letter is one person writing with care. The Birds are two people talking at once.",
+   "game": {
+    "says": "They are talking about you.",
+    "pay": 0,
+    "go": null
+   }
   },
   {
    "number": 13,
@@ -479,7 +539,12 @@
      "says": "A new love, or an old one that feels new."
     }
    ],
-   "apart": "The Stork changes something that is already there. The Child is there for the first time."
+   "apart": "The Stork changes something that is already there. The Child is there for the first time.",
+   "game": {
+    "says": "Start something small.",
+    "pay": 0,
+    "go": null
+   }
   },
   {
    "number": 14,
@@ -516,7 +581,12 @@
      "says": "There is a sentence in there that is doing something sneaky."
     }
    ],
-   "apart": "The Snake is after what it wants, and takes its time. The Fox is quick, and is gone before you count."
+   "apart": "The Snake is after what it wants, and takes its time. The Fox is quick, and is gone before you count.",
+   "game": {
+    "says": "Tricked. Back to the Tree, 5.",
+    "pay": 0,
+    "go": 5
+   }
   },
   {
    "number": 15,
@@ -553,7 +623,12 @@
      "says": "An old tie that can carry a great deal."
     }
    ],
-   "apart": "The Dog is your friend and stands beside you. The Bear is stronger than you are."
+   "apart": "The Dog is your friend and stands beside you. The Bear is stronger than you are.",
+   "game": {
+    "says": "It is asleep. Tiptoe past.",
+    "pay": 0,
+    "go": null
+   }
   },
   {
    "number": 16,
@@ -590,7 +665,12 @@
      "says": "A sudden decision, taken for the sake of something better."
     }
    ],
-   "apart": "The Sun is shining on you now. The Stars are for finding the way at night."
+   "apart": "The Sun is shining on you now. The Stars are for finding the way at night.",
+   "game": {
+    "says": "They shine. Take 6.",
+    "pay": 6,
+    "go": null
+   }
   },
   {
    "number": 17,
@@ -627,7 +707,12 @@
      "says": "You decided quickly, and you are allowed to decide again."
     }
    ],
-   "apart": "The Ship takes you away. The Stork brings you back to a nest that is a little different."
+   "apart": "The Ship takes you away. The Stork brings you back to a nest that is a little different.",
+   "game": {
+    "says": "Time for a change.",
+    "pay": 0,
+    "go": null
+   }
   },
   {
    "number": 18,
@@ -664,7 +749,12 @@
      "says": "The answer is a person. Ask them."
     }
    ],
-   "apart": "The Bear looks after you because it is big. The Dog does it because it likes you."
+   "apart": "The Bear looks after you because it is big. The Dog does it because it likes you.",
+   "game": {
+    "says": "A good friend. Sit and stay.",
+    "pay": 0,
+    "go": null
+   }
   },
   {
    "number": 19,
@@ -701,7 +791,12 @@
      "says": "Peace and quiet, all by yourself, with the door shut."
     }
    ],
-   "apart": "The House is where you belong. The Tower is where you need an appointment."
+   "apart": "The House is where you belong. The Tower is where you need an appointment.",
+   "game": {
+    "says": "There is a toll. Pay 2.",
+    "pay": -2,
+    "go": null
+   }
   },
   {
    "number": 20,
@@ -738,7 +833,12 @@
      "says": "The secret is out."
     }
    ],
-   "apart": "The House is for the family. The Garden is for everybody."
+   "apart": "The House is for the family. The Garden is for everybody.",
+   "game": {
+    "says": "Everybody is here.",
+    "pay": 0,
+    "go": null
+   }
   },
   {
    "number": 21,
@@ -775,7 +875,12 @@
      "says": "Your letter is on somebody's desk, underneath another one."
     }
    ],
-   "apart": "The Cross goes with you wherever you go. The Mountain stays where it is, so you can leave it behind."
+   "apart": "The Cross goes with you wherever you go. The Mountain stays where it is, so you can leave it behind.",
+   "game": {
+    "says": "There is no way round. Wait here.",
+    "pay": 0,
+    "go": "wait"
+   }
   },
   {
    "number": 22,
@@ -812,7 +917,12 @@
      "says": "A promise that could be taken two ways. Best to ask which was meant."
     }
    ],
-   "apart": "The Clouds are when you cannot see. At the Paths you can see very well, and that is the trouble."
+   "apart": "The Clouds are when you cannot see. At the Paths you can see very well, and that is the trouble.",
+   "game": {
+    "says": "That was the wrong one. Back to the Garden, 20.",
+    "pay": 0,
+    "go": 20
+   }
   },
   {
    "number": 23,
@@ -849,7 +959,12 @@
      "says": "Look at what leaves the bank by itself every month."
     }
    ],
-   "apart": "The Cross is one heavy weight. The Mice are forty light ones."
+   "apart": "The Cross is one heavy weight. The Mice are forty light ones.",
+   "game": {
+    "says": "They ate your lunch.",
+    "pay": 0,
+    "go": null
+   }
   },
   {
    "number": 24,
@@ -886,7 +1001,12 @@
      "says": "You are fond of the place where you work. It does happen."
     }
    ],
-   "apart": "The Flowers are a nice thing to do. The Heart is why somebody did it."
+   "apart": "The Flowers are a nice thing to do. The Heart is why somebody did it.",
+   "game": {
+    "says": "You are in love. The Gentleman, or the Lady?",
+    "pay": 0,
+    "go": "heart"
+   }
   },
   {
    "number": 25,
@@ -923,7 +1043,12 @@
      "says": "Somebody powerful is on your side, on certain terms."
     }
    ],
-   "apart": "The Anchor stays because it is heavy. The Ring stays because you said so."
+   "apart": "The Anchor stays because it is heavy. The Ring stays because you said so.",
+   "game": {
+    "says": "A promise. Take 3.",
+    "pay": 3,
+    "go": null
+   }
   },
   {
    "number": 26,
@@ -960,7 +1085,12 @@
      "says": "Somebody is fond of somebody and has not said so."
     }
    ],
-   "apart": "The Letter is meant for you to read. With the Book, you have to ask."
+   "apart": "The Letter is meant for you to read. With the Book, you have to ask.",
+   "game": {
+    "says": "It is shut. Back to the Garden, 20.",
+    "pay": 0,
+    "go": 20
+   }
   },
   {
    "number": 27,
@@ -997,7 +1127,12 @@
      "says": "Get the promise on paper."
     }
    ],
-   "apart": "The Rider brings news and is gone. The Letter is still there in the morning."
+   "apart": "The Rider brings news and is gone. The Letter is still there in the morning.",
+   "game": {
+    "says": "It is a bill. Pay 2.",
+    "pay": -2,
+    "go": null
+   }
   },
   {
    "number": 28,
@@ -1034,7 +1169,12 @@
      "says": "There is a quarrel, and he is in it. He may be why."
     }
    ],
-   "apart": "The Bear is somebody with power. The Gentleman is simply a man, and the cards beside him do the rest."
+   "apart": "The Bear is somebody with power. The Gentleman is simply a man, and the cards beside him do the rest.",
+   "game": {
+    "says": "He shows you the way to the Sun, 31.",
+    "pay": 0,
+    "go": 31
+   }
   },
   {
    "number": 29,
@@ -1071,7 +1211,12 @@
      "says": "There is news about her, or she is the one who tells you."
     }
    ],
-   "apart": "Some books read the Snake as a woman too, and a rival. We leave that out. The Lady is only a lady."
+   "apart": "Some books read the Snake as a woman too, and a rival. We leave that out. The Lady is only a lady.",
+   "game": {
+    "says": "She shows you the way to the Moon, 32.",
+    "pay": 0,
+    "go": 32
+   }
   },
   {
    "number": 30,
@@ -1108,7 +1253,12 @@
      "says": "There is a choice, and it can wait until after lunch."
     }
    ],
-   "apart": "The Tree takes a long time because it is growing. The Lilies take a long time because they are enjoying it."
+   "apart": "The Tree takes a long time because it is growing. The Lilies take a long time because they are enjoying it.",
+   "game": {
+    "says": "Peace and quiet.",
+    "pay": 0,
+    "go": null
+   }
   },
   {
    "number": 31,
@@ -1145,7 +1295,12 @@
      "says": "The change turns out to be a good idea."
     }
    ],
-   "apart": "The Clover is luck. The Sun is good weather, and you can plan a day around it."
+   "apart": "The Clover is luck. The Sun is good weather, and you can plan a day around it.",
+   "game": {
+    "says": "A lovely day.",
+    "pay": 0,
+    "go": null
+   }
   },
   {
    "number": 32,
@@ -1182,7 +1337,12 @@
      "says": "You do your work steadily, and it has been seen."
     }
    ],
-   "apart": "The Heart is who you love. The Moon is how you feel about it at midnight."
+   "apart": "The Heart is who you love. The Moon is how you feel about it at midnight.",
+   "game": {
+    "says": "People know your name.",
+    "pay": 0,
+    "go": null
+   }
   },
   {
    "number": 33,
@@ -1219,7 +1379,12 @@
      "says": "One thing is certain, which is that it is a muddle."
     }
    ],
-   "apart": "The Book has the answer inside and is shut. The Key is what you open it with."
+   "apart": "The Book has the answer inside and is shut. The Key is what you open it with.",
+   "game": {
+    "says": "It fits. Take 2.",
+    "pay": 2,
+    "go": null
+   }
   },
   {
    "number": 34,
@@ -1256,7 +1421,12 @@
      "says": "A generous present. Somebody saved up for it."
     }
    ],
-   "apart": "The Bear can be money too, the kind that sits in a bank and grows. The Fish are the kind that swims through your hands."
+   "apart": "The Bear can be money too, the kind that sits in a bank and grows. The Fish are the kind that swims through your hands.",
+   "game": {
+    "says": "You bought too many. Pay 2.",
+    "pay": -2,
+    "go": null
+   }
   },
   {
    "number": 35,
@@ -1293,7 +1463,12 @@
      "says": "A friend for life."
     }
    ],
-   "apart": "The Mountain keeps you from going on. The Anchor keeps you from drifting off."
+   "apart": "The Mountain keeps you from going on. The Anchor keeps you from drifting off.",
+   "game": {
+    "says": "The pot is yours.",
+    "pay": 0,
+    "go": "win"
+   }
   },
   {
    "number": 36,
@@ -1330,7 +1505,12 @@
      "says": "You know something and you would rather not."
     }
    ],
-   "apart": "The Mice are small and many. The Cross is one thing, and you know exactly what it is."
+   "apart": "The Mice are small and many. The Cross is one thing, and you know exactly what it is.",
+   "game": {
+    "says": "One step too far. Wait here.",
+    "pay": 0,
+    "go": "wait"
+   }
   }
  ],
  "places": [

@@ -6,6 +6,7 @@ import { shuffle } from '../core/shuffle';
 import { Board, large, small } from './Board';
 import { Cards } from './Cards';
 import { Front, type Way } from './Front';
+import { Game } from './Game';
 import { Keep } from './Keep';
 import { Lay } from './Lay';
 import { Own } from './Own';
@@ -58,7 +59,7 @@ export function App() {
     return () => clearTimeout(t);
   }, [open, kept, question, note]);
   useEffect(() => { if (place) return; if (way || open) top.current?.focus({ preventScroll: true }); scrollTo({ top: 0, behavior: 'instant' }); }, [way, open, place]);
-  useEffect(() => { document.title = typeof place === 'number' ? `${card(place).name}: ESPERON` : place ? 'The 36 cards: ESPERON' : open ? `${title(open.reading)}: ESPERON` : TITLE; }, [place, open]);
+  useEffect(() => { document.title = typeof place === 'number' ? `${card(place).name}: ESPERON` : place === 'game' ? 'The Game of Hope: ESPERON' : place ? 'The 36 cards: ESPERON' : open ? `${title(open.reading)}: ESPERON` : TITLE; }, [place, open]);
 
   const lay = (reading: Reading, code: string, mine: Saved | null) => {
     clear();
@@ -86,11 +87,12 @@ export function App() {
       <header className="bar">
         <button className="brand" onClick={again}>ESPERON</button>
         <a href="#cards" aria-current={place === 'all' ? 'page' : undefined}>The 36 cards</a>
+        <a href="#game" aria-current={place === 'game' ? 'page' : undefined}>The game</a>
         {!way && !open && !place && list.length > 0 && <button className="plain" onClick={() => document.getElementById('readings')?.scrollIntoView()}>Your readings ({list.length})</button>}
         <a href={CARTRIDGE}>The Atari version</a>
       </header>
       <main>
-        {place ? <Cards place={place} />
+        {place === 'game' ? <Game /> : place ? <Cards place={place} />
           : open ? <Table key={open.code} head={top} {...open} question={question} again={again}>
             <Keep question={question} ask={(q) => { ask(q); say(''); setLeaving(false); }} note={note} write={(n) => { setNote(n); say(''); setLeaving(false); }}
               saved={kept !== null} changed={loose} said={said} leaving={leaving} save={save} leave={leave} />

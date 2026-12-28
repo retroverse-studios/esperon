@@ -52,6 +52,7 @@ function One({ c, head }: { c: Card; head: React.RefObject<HTMLHeadingElement | 
           <div><dt>When it comes first</dt><dd>{c.first}</dd></div>
           <div><dt>When it comes second</dt><dd>{c.second}</dd></div>
           <div><dt>Easily mixed up</dt><dd>{c.apart}</dd></div>
+          <div><dt>In <a href="#game">the dice game</a></dt><dd>{c.game.says}</dd></div>
         </dl>
         <section className="worked">
           <h2>Three pairs, in plain words</h2>

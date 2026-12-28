@@ -1,6 +1,6 @@
 # ESPERON: brief
 
-Written 2026-12-28. The big web version of [the Atari cartridge](https://github.com/retroverse-studios/esperon-2600), as NUMERON, ASTRON, ARCANON and HEXON have. Michael agreed to a painted pack, a book to download, and to seeing three looks first. Things marked *proposed* are open.
+Written 2026-12-28. The big web version of [the Atari cartridge](https://github.com/retroverse-studios/esperon-2600), as NUMERON, ASTRON, ARCANON and HEXON have. Michael agreed to a painted pack, a book to download, and to seeing three looks first. Things marked *proposed* were open when it was written.
 
 ## What it is
 
@@ -29,7 +29,9 @@ Thirty-six cards with one plain picture each: a ship, a key, a fox, a letter. A 
 2. The rules, checked against the cartridge's own. **Built.**
 3. The table, and a front page. **Built,** 2026-12-28, with all 36 to browse, your own cards, saved readings, and a reading to print.
 4. The longer words, and the book. **Built,** 2026-12-28. 96 pages of A5, with each painting facing its words.
-5. The dice game.
-6. The pack to print.
+5. The dice game. **Built,** 2026-12-28, for two to four, and any of them but one can be ESPERON.
+6. The pack to print. **Built,** 2026-12-28, for A4 and US Letter.
+
+That is all of the brief.
 
 The facts about the cards, and where they came from, are in [the cartridge's brief](https://github.com/retroverse-studios/esperon-2600/blob/main/BRIEF.md).

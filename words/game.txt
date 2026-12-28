@@ -1,0 +1,37 @@
+# The Game of Hope: what is said when somebody lands on each card. What it does comes from the cartridge's own words/cards.txt.
+1 | News is on its way.
+2 | A little luck.
+3 | A fair wind. Sail on to the Birds, 12.
+4 | The roof leaks. Pay 2.
+5 | Sit in the shade for a minute.
+6 | Lost in the fog. Back to the Clover, 2.
+7 | It bites. Pay 3.
+8 | Wait here.
+9 | They are for you.
+10 | Mind your toes.
+11 | Pay 2, and go on to the Child, 13.
+12 | They are talking about you.
+13 | Start something small.
+14 | Tricked. Back to the Tree, 5.
+15 | It is asleep. Tiptoe past.
+16 | They shine. Take 6.
+17 | Time for a change.
+18 | A good friend. Sit and stay.
+19 | There is a toll. Pay 2.
+20 | Everybody is here.
+21 | There is no way round. Wait here.
+22 | That was the wrong one. Back to the Garden, 20.
+23 | They ate your lunch.
+24 | You are in love. The Gentleman, or the Lady?
+25 | A promise. Take 3.
+26 | It is shut. Back to the Garden, 20.
+27 | It is a bill. Pay 2.
+28 | He shows you the way to the Sun, 31.
+29 | She shows you the way to the Moon, 32.
+30 | Peace and quiet.
+31 | A lovely day.
+32 | People know your name.
+33 | It fits. Take 2.
+34 | You bought too many. Pay 2.
+35 | The pot is yours.
+36 | One step too far. Wait here.

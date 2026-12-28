@@ -2,7 +2,7 @@
 
 Thirty-six cards with one plain picture each, to read in pairs, in a browser. It grew out of [ESPERON for the Atari 2600](https://esperon-2600.retroverse.studio/), and it is a sibling of [NUMERON](https://numeron.retroverse.studio/), [ASTRON](https://astron.retroverse.studio/), [ARCANON](https://arcanon.retroverse.studio/) and [HEXON](https://hexon.retroverse.studio/).
 
-**Status, 2026-12-28:** the table works. Take two cards, three or nine from a pack that is face down, or lay out all 36 and read the ones around your own. Every card has a page. You can type in the cards from a real pack, save a reading in your browser with a note, print it, or share a link. There is a [beginner's book](https://esperon.retroverse.studio/esperon-book.pdf) to download, 96 pages of A5. The dice game and a pack to print are still to come, and the [brief](BRIEF.md) has the order.
+**Status, 2026-12-28:** the table works. Take two cards, three or nine from a pack that is face down, or lay out all 36 and read the ones around your own. Every card has a page. You can type in the cards from a real pack, save a reading in your browser with a note, print it, or share a link. There is a [beginner's book](https://esperon.retroverse.studio/esperon-book.pdf) to download, 96 pages of A5. You can play the Game of Hope, the dice game the cards were made for, with up to four of you round one screen, or against ESPERON. And there is a pack to print and cut out, for [A4](https://esperon.retroverse.studio/print/esperon-pack-a4.pdf) or [US Letter](https://esperon.retroverse.studio/print/esperon-pack-letter.pdf).
 
 **[Use it at esperon.retroverse.studio](https://esperon.retroverse.studio/)**
 
@@ -22,7 +22,7 @@ pnpm dev
 pnpm test
 ```
 
-The words about the cards are in [`words/cards.txt`](words/cards.txt). `python3 tools/words.py` brings them into the page, with the short ones from [the cartridge](https://github.com/retroverse-studios/esperon-2600) in the folder beside this one. `python3 tools/book.py` makes the book. `python3 tools/pack.py` makes the cards again from the paintings, and `python3 tools/share.py` makes the picture that a shared link shows.
+The words about the cards are in [`words/cards.txt`](words/cards.txt). `python3 tools/words.py` brings them into the page, with the short ones from [the cartridge](https://github.com/retroverse-studios/esperon-2600) in the folder beside this one. What the dice game says is in [`words/game.txt`](words/game.txt). `python3 tools/book.py` makes the book, and `python3 tools/sheets.py` the pack to print. `python3 tools/pack.py` makes the cards again from the paintings, and `python3 tools/share.py` makes the picture that a shared link shows.
 
 ## Who made this, and how
 

@@ -20,8 +20,10 @@ export const LAYOUTS: Record<Exclude<Layout, 'cart'>, { name: string; what: stri
 /** Two codes can hold the same reading, because each link is scrambled afresh. */
 export const same = (a: string, b: string) => { const x = unlink(a); return x !== null && JSON.stringify(x) === JSON.stringify(unlink(b)); };
 
-/** Where a link goes: all the cards, one of them, or null when it is something else. */
-export function placeOf(hash: string): 'all' | number | null {
+/** Where a link goes: all the cards, one of them, the dice game, or null when it is something else. */
+export type Place = 'all' | 'game' | number;
+export function placeOf(hash: string): Place | null {
+  if (hash === '#game') return 'game';
   if (hash === '#cards') return 'all';
   const n = Number(/^#card-([1-9]\d?)$/.exec(hash)?.[1]);
   return n >= 1 && n <= CARDS.length ? n : null;

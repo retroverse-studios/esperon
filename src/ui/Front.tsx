@@ -82,6 +82,26 @@ export function Front({ question, ask, choose, list, shelf }: {
         </div>
       </section>
 
+      <section className="volume">
+        <img src="./art/print.webp" width="1286" height="909" alt="A sheet of the pack: eight cards with their names and numbers, and marks to cut by" loading="lazy" />
+        <div>
+          <h2>The pack, to print and cut out</h2>
+          <p>All 36 cards, with four more that say how to read them and how to play. A small die under a name says what the card does in <a href="#game">the dice game</a>.</p>
+          <p>It takes five sheets, printed on both sides at 100%, on card if your printer can take it. A card is a little smaller than A7, so A7 sleeves fit.</p>
+          <p>Free, as a PDF of 5 MB: <a href="./print/esperon-pack-a4.pdf">A4</a> or <a href="./print/esperon-pack-letter.pdf">US Letter</a>.</p>
+        </div>
+      </section>
+
+      <section className="volume hopeful">
+        <a href="#game"><img src="./art/game.webp" width="1100" height="1032" alt="The 36 cards laid out as a board, with four round counters on them: a red heart, a blue spade, a green club and a gold diamond" loading="lazy" /></a>
+        <div>
+          <h2>Play the Game of Hope</h2>
+          <p>Race along the 36 cards with two dice, from the Rider to the Anchor. The Fox sends you back, the Coffin holds you up, and the first to the Anchor takes the pot.</p>
+          <p>Two to four can play round one screen. ESPERON will take a seat if you are short of people.</p>
+          <p><a className="go" href="#game">Play it</a></p>
+        </div>
+      </section>
+
       <section className="old">
         <h2>They were a board game first</h2>
         <div>
