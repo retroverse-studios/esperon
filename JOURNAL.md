@@ -13,3 +13,5 @@ How the big ESPERON came about: what was asked for, what was built, what was sen
 **Old print.** Michael chose it over the tattoo and the carving. Every card has its own few colours written down, and a program gives all of them the same paper afterwards, because the model paints it a little different each time.
 
 **The rules.** These were written while the cards were being painted. The cartridge always deals your card to one of the 16 middle places, so that it has eight neighbours. Here it lies wherever it falls, as on a real table. At an edge something is missing, and the reading says so: "There is nothing behind you."
+
+**The pack, the same evening.** 28 of the 36 were right the first time, which is far better than ARCANON's crowded cards did. One plain thing on a card is what the model is good at. The Scythe came out as a pickaxe, and the Gentleman with one hat on his head and another in his hand. Eight were painted again. The back is made by a program from the pack's own Clover and Anchor, because the painted one had clovers with three leaves.

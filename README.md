@@ -2,9 +2,9 @@
 
 Thirty-six cards with one plain picture each, to read in pairs, in a browser. It grew out of [ESPERON for the Atari 2600](https://esperon-2600.retroverse.studio/), and it is a sibling of [NUMERON](https://numeron.retroverse.studio/), [ASTRON](https://astron.retroverse.studio/), [ARCANON](https://arcanon.retroverse.studio/) and [HEXON](https://hexon.retroverse.studio/).
 
-**Status, 2026-12-28:** just begun. There is a [brief](BRIEF.md), and three looks for the painted pack are on trial.
+**Status, 2026-12-28:** the pack of 36 is painted, in the look of old hand-coloured prints, and the rules of a reading are built and tested. There is no page to use yet. The [brief](BRIEF.md) says what comes next.
 
-![The Ship, the Fox, the Letter and the Lady, as an old print, a sailor's tattoo and carved wood](art/trials/looks.jpg)
+![All 36 cards, in the look of old hand-coloured prints](art/pack.jpg)
 
 The meanings belong to a tradition that grew up in the 1800s, and there is no scientific evidence that cards tell anybody anything. It is for fun, and nothing here predicts anything.
 

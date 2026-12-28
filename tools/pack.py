@@ -15,7 +15,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW, OUT = os.path.join(HERE, "art", "raw"), os.path.join(HERE, "public", "cards")
-PAPER, SIZE, SMALL, TRIM = np.array([240, 233, 214.]), (720, 1040), (240, 347), 0.045
+PAPER, SIZE, SMALL, TRIM = np.array([240, 233, 214.]), (720, 1040), (240, 347), 0.056
 CARDS = [*range(1, 37), "back"]
 
 

@@ -13,7 +13,7 @@ Thirty-six cards with one plain picture each: a ship, a key, a fox, a letter. A 
 
 ## What it shows, *proposed*
 
-1. **A painted pack of 36**, one plain object on each. Three looks were on trial in `art/trials/looks.jpg`, and Michael chose the old print. **Being painted.**
+1. **A painted pack of 36**, one plain object on each. Three looks were on trial in `art/trials/looks.jpg`, and Michael chose the old print. **Done,** all 36 and a back.
 2. **Layouts:** a pair, three in a row, the square of nine, and all 36 with your own card among them. The last is the one the old leaflet describes, and the cartridge reads the eight cards around yours.
 3. **Longer readings** than a television line has room for. The cartridge has a thing and a colouring for each card, 72 short pieces. Here each card can have a page.
 4. **All 36 to browse**, with the picture, the meaning, and what each does in the dice game.

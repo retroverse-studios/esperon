@@ -7,7 +7,7 @@ ESPERON is made with the help of generative AI models. This page says what they 
 - **The brief.** Wrote [`BRIEF.md`](BRIEF.md), from what I asked for and from the notes kept with the Atari cartridge.
 - **The code.** Wrote the shuffle, the layouts, the readings and the tests.
 - **The words.** Wrote what each card means, for the cartridge and its booklet first. They are used here as they are.
-- **The pack.** Wrote what each of the 36 cards shows, in [`tools/paint.py`](tools/paint.py), and an image model is painting them. They look like hand-coloured prints, and nothing was engraved.
+- **The pack.** Wrote what each of the 36 cards shows, in [`tools/paint.py`](tools/paint.py), and an image model painted them. They look like hand-coloured prints, and nothing was engraved. A program trims them, and puts the back together from the Clover and the Anchor.
 - **The trial paintings.** Wrote what each card shows, and an image model painted it. The words it was given are in [`art/trials/trial.py`](art/trials/trial.py). One look is like an old print, one like a sailor's tattoo and one like carved wood. Nothing was engraved, inked or carved.
 - **The documents.** Wrote the README, the journal and this page.
 
@@ -23,7 +23,7 @@ The cards are from *Das Spiel der Hoffnung*, a board game that Johann Kaspar Hec
 
 ## How the work is checked
 
-There is no page to use yet. `pnpm test` opens 600 of the cartridge's readings and compares what they say with the cartridge's own Python. It checks that a shuffle puts every card in every place as often as any other, that a reading works wherever your card falls, and that links read back the same.
+A model looked at every painted card, and eight were painted again. There is no page to use yet. `pnpm test` opens 600 of the cartridge's readings and compares what they say with the cartridge's own Python. It checks that a shuffle puts every card in every place as often as any other, that a reading works wherever your card falls, and that links read back the same.
 
 Mistakes may remain. If you find one, please [open an issue](https://github.com/retroverse-studios/esperon/issues) or send a pull request.
 
