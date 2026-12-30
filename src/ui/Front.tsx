@@ -45,7 +45,7 @@ export function Front({ question, ask, choose, list, shelf }: {
           <label className="asked">Your question, if you want to write it down
             <input value={question} maxLength={140} autoComplete="off" onChange={(e) => ask(e.target.value)} />
           </label>
-          <p className="small">It stays in this browser. Nothing is sent anywhere.</p>
+          <p className="small">Your question stays in this browser. The answer is for fun, and predicts nothing.</p>
           <p className="ways"><button className="go" onClick={() => choose('pair')}>Take two cards</button> <button className="plain" onClick={() => document.getElementById('ways')?.scrollIntoView()}>Or lay out more</button></p>
         </div>
       </section>
@@ -118,6 +118,12 @@ export function Front({ question, ask, choose, list, shelf }: {
           <p><a href={CARTRIDGE}>Play the Atari version</a></p>
         </div>
         <img src="./art/atari.png" width="640" height="424" alt="The Atari screen: a house with a red roof, a fox, and the words your own house, and not quite honest" loading="lazy" />
+      </section>
+
+      <section>
+        <h2>What this is</h2>
+        <p className="lead"><strong>It is for fun.</strong> There is no scientific evidence that cards can tell you about yourself or your future. Nothing here predicts anything, and none of it is advice.</p>
+        <p className="lead">The shuffle is fair, and nobody chooses the cards for you. The meanings are a tradition, and joining them into a story is the good part.</p>
       </section>
 
       <section>

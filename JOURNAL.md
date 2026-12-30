@@ -32,3 +32,5 @@ A link is scrambled afresh each time it is made, so two links can hold one readi
 - **Seats.** The cartridge has you against ESPERON, or two people. Here there are four seats, and each is a person, ESPERON or nobody. The counters have the four suits of playing cards on them, so that they differ in shape as well as in colour.
 - **No button to say "I have read it".** What each player did last stays beside their name. When ESPERON has moved, you can read it before you throw.
 - **The pack.** The paintings have no numbers and the game needs them, so the printed cards have the number and the name under the picture, and a small die with what the card does. Two of the four extra cards had lost their last lines at the cut, and nobody would have known until the paper was cut. The program now looks at the foot of those cards and stops.
+
+**2026-12-30, for fun.** Michael asked for it to be plain, in every Fortune Machine, that this is for fun, and to say it in the same way in all of them. Here it was only in small print at the foot. The front page has a part called "What this is" now, and the line under the question says it too.
