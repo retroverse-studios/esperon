@@ -109,7 +109,7 @@ export function App() {
           )}
       </main>
       <footer>
-        <p>It is for fun. The shuffle is fair, and there is no scientific evidence that cards tell anybody anything. Nothing here predicts anything.</p>
+        <p>It is for fun. The shuffle is fair, and there is no scientific evidence that cards tell anybody anything. Nothing here predicts anything. Mistakes may remain. If you find one, please <a href="https://github.com/retroverse-studios/esperon/issues">tell us</a>.</p>
         <p>The cards come from a board game of about 1799, and the meanings from many people since. The words here are our own. <a href="https://github.com/retroverse-studios/esperon-2600/blob/main/BRIEF.md#where-the-facts-came-from">Where we read about them</a>.</p>
         <p>ESPERON is made by <a href="https://2600.retroverse.studio/">RetroVerse Studios</a> with the help of generative AI models. They painted the cards too, in the look of old prints. <a href={CODE + '/blob/main/AI-USE.md'}>How AI was used</a>.</p>
       </footer>
