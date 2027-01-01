@@ -1,0 +1,36 @@
+1: A communication, | currently in the post. | I should answer the door.
+2: A modest stroke of luck, | and statistically fortunate. | Conduct a small trial.
+3: An expedition, | from a considerable distance. | Go and make your own observations.
+4: The domestic sphere, | in a domestic setting. | Begin with a study of the home.
+5: A well-rooted matter, | growing at the rate of an oak. | Allow it several terms.
+6: A muddle, | and poorly explained. | Wait for better data.
+7: A temptation, | with a twist in the second paragraph. | Enquire as to its motives.
+8: A conclusion, | and now of historical interest. | Close the file, gently.
+9: A bouquet, or a compliment, | presented with every courtesy. | Write a note of thanks.
+10: An abrupt decision, | and edited severely. | Decide. Deliberation has concluded.
+11: A long-running debate, | repeated in every journal. | Concede. It saves years.
+12: A lively correspondence, | and discussed beyond its merits. | Telephone them.
+13: A first draft, | and entirely new to the field. | Begin with one paragraph.
+14: An ingenious trick, | and the footnotes do not check out. | Verify it twice.
+15: A formidable colleague, | with substantial backing. | Be magnanimous.
+16: A bright hypothesis, | and a worthy line of enquiry. | Choose one star, and cite it.
+17: A revised edition, | and already under revision. | Alter one variable.
+18: A loyal colleague, | from a wholly reliable source. | Consult a friend.
+19: The administration building, | and a trifle draughty. | Step back and survey it.
+20: A reception with small sandwiches, | open to the public. | Attend. Wear the badge.
+21: An impediment, | held up in committee. | Take the other route.
+22: A choice of two papers, | with two possible answers. | Select one, and proceed.
+23: A nagging concern, | diminishing by a little each day. | Attend to the small leak.
+24: An affair of the heart, | and very close to your own subject. | State it aloud. No slides.
+25: A binding agreement, | subject to certain conditions. | Honour what you signed.
+26: An unpublished finding, | held in the closed stacks. | Do the reading.
+27: A letter, | set down in legible ink. | Write it, and sign it.
+28: A certain gentleman, | and he is listed as a contributor. | Put the question to him.
+29: A certain lady, | and she is listed as a contributor. | Put the question to her.
+30: A quiet sabbatical, | proceeding without haste. | Sit in the good chair.
+31: A splendid result, | and most warmly received. | Hold today's class outdoors.
+32: A strong sentiment, | and bound to be remarked upon. | Sleep on it. I recommend eight hours.
+33: The solution, | proved beyond reasonable doubt. | Try the obvious key. It is a method.
+34: A generous grant, | of appreciable value. | Count it. Show your working.
+35: A steady post, | with permanent tenure. | Hold your position.
+36: A heavy teaching load, | and rather weighing on one. | Put the books down for a minute.

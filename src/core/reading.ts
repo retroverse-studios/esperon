@@ -1,5 +1,6 @@
 import words from './words.json';
 import { dice, below, type Roll } from './shuffle';
+import { words as own, type Voice } from './voices';
 
 export type Card = (typeof words.cards)[number];
 export const CARDS: readonly Card[] = words.cards;
@@ -21,7 +22,9 @@ export const GENTLEMAN = 28, LADY = 29;
 export type Reading = { layout: Layout; cards: readonly number[]; me?: number };
 
 /** Two cards make a sentence: the first is the thing, and the second gives it its colouring. */
-export const pair = (a: number, b: number) => `${card(a).thing} ${card(b).colour}`;
+export const pair = (a: number, b: number, v: Voice = 'house') => `${thing(a, v)} ${own(v, b)?.[1] ?? card(b).colour}`;
+export const thing = (n: number, v: Voice) => own(v, n)?.[0] ?? card(n).thing;
+const advice = (n: number, v: Voice) => own(v, n)?.[2] ?? card(n).tries;
 
 /** One pair of the reading. at: where its two cards are in `cards`. */
 export type Part = { name: string; lies: string; at: readonly number[]; says: string };
@@ -36,32 +39,32 @@ const EMPTY = [
   'There is nothing ahead of you. Your card lies at the edge, so what is next is still blank.',
 ];
 
-function around(cards: readonly number[], wide: number, middle: number): Part[] {
+function around(cards: readonly number[], wide: number, middle: number, v: Voice): Part[] {
   const tall = cards.length / wide, row = Math.floor(middle / wide), column = middle % wide;
   return ROUND.map((two, i) => {
     const at = two.map(([r, c]) => [row + r, column + c] as const).filter(([r, c]) => r >= 0 && r < tall && c >= 0 && c < wide).map(([r, c]) => r * wide + c);
     const [a, b] = at, place = words.places[i]!;
     // beside an edge the corner can be missing and the neighbour there. Never the other way about
-    const says = a === undefined ? EMPTY[i]! : b === undefined ? `${card(cards[a]!).thing.replace(/,$/, '')}.` : pair(cards[a]!, cards[b]!);
+    const says = a === undefined ? EMPTY[i]! : b === undefined ? `${thing(cards[a]!, v).replace(/,$/, '')}.` : pair(cards[a]!, cards[b]!, v);
     return { ...place, at, says };
   });
 }
 
-export function tell({ layout, cards, me }: Reading): Told {
+export function tell({ layout, cards, me }: Reading, v: Voice = 'house'): Told {
   if (cards.length !== COUNT[layout] || new Set(cards).size !== cards.length) throw new RangeError('those cards do not make this layout');
-  if (layout === 'pair') return { parts: [{ name: 'The pair', lies: 'The first card is the thing, and the second colours it', at: [0, 1], says: pair(cards[0]!, cards[1]!) }], tries: card(cards[1]!).tries, around: null };
+  if (layout === 'pair') return { parts: [{ name: 'The pair', lies: 'The first card is the thing, and the second colours it', at: [0, 1], says: pair(cards[0]!, cards[1]!, v) }], tries: advice(cards[1]!, v), around: null };
   if (layout === 'three') {
     return {
-      parts: [{ name: 'To begin with', lies: 'The first card, coloured by the second', at: [0, 1], says: pair(cards[0]!, cards[1]!) },
-        { name: 'And then', lies: 'The second card, coloured by the third', at: [1, 2], says: pair(cards[1]!, cards[2]!) }],
-      tries: card(cards[2]!).tries, around: null,
+      parts: [{ name: 'To begin with', lies: 'The first card, coloured by the second', at: [0, 1], says: pair(cards[0]!, cards[1]!, v) },
+        { name: 'And then', lies: 'The second card, coloured by the third', at: [1, 2], says: pair(cards[1]!, cards[2]!, v) }],
+      tries: advice(cards[2]!, v), around: null,
     };
   }
   const middle = layout === 'all' ? cards.indexOf(me!) : 4;
   if (middle < 0) throw new RangeError('your own card is not there');
-  const parts = around(cards, layout === 'all' ? 6 : 3, middle), ahead = parts[3]!.at[0];
+  const parts = around(cards, layout === 'all' ? 6 : 3, middle, v), ahead = parts[3]!.at[0];
   // the cartridge takes its advice from the card ahead. At the edge there is none, so your own card gives it
-  return { parts, tries: card(cards[ahead ?? middle]!).tries, around: middle };
+  return { parts, tries: advice(cards[ahead ?? middle]!, v), around: middle };
 }
 
 /* Links. The cartridge's are 20 digits: esperon-2600/site/report/reading.js has the same. The table's own begin with a

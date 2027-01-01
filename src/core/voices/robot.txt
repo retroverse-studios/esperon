@@ -1,0 +1,36 @@
+1: One incoming message, | arriving in several moments. | Open the door. I have no hands for it.
+2: Luck, quantity small, | with luck above the average. | Risk one unit.
+3: A journey, | from coordinates far away. | Go. Look. Return.
+4: Your house, | within ten metres of home. | Start at home. Home is the default.
+5: A tree-like process, | growing one ring at a time. | Wait. Water. Wait.
+6: An unclear picture, | and I cannot focus on it. | Resume when visible.
+7: A wanted object, | with one hidden condition. | Ask it: what is your purpose?
+8: An ending, | and the process has closed. | Let it stay closed. Do not reopen.
+9: One gift, | transferred with a smile. | Output: thank you.
+10: A cut, duration one second, | and shorter than planned. | Decide. I have counted to three.
+11: An argument, | repeated. Repeated. Repeated. | Let them win. Exit the loop.
+12: Much human chirping, | and mentioned four hundred times. | Call them. Use the voice.
+13: A new small unit, | and first switched on today. | Start with the smallest part.
+14: A trick, | and it does not match its label. | Check. Check again. Two checks.
+15: A large strong friend, | with a high weight rating. | Be large in manner also.
+16: A hope, | and within the range of wishing. | Select one star. Do not select all.
+17: A change, sign positive, | and changing as I speak. | Change one setting.
+18: A friend, loyalty one hundred, | and it has passed every trust test. | Ask a friend. This is allowed.
+19: An office, | and below room temperature. | Step back two metres. Look.
+20: Many humans at once, | and visible from all sides. | Go to the humans.
+21: An obstacle, | and not moving. Like me, at stairs. | Go round. Stairs are not for everyone.
+22: A choice, | with exactly two branches. | Take one branch. Both is an error.
+23: A small worry, | reduced by one bite daily. | Repair the small leak.
+24: Love. I have the word, | and stored nearest to your heart. | Say it aloud. Volume: medium.
+25: A promise, | with strings. I have counted four. | Do what you said you would do.
+26: A locked file, | and access is denied. Politely. | Read the manual. I love the manual.
+27: A letter, made of paper, | and saved in writing. | Write it down. Memory fails. Not mine.
+28: A certain man, | and he is a component of it. | Ask him. He has the data.
+29: A certain lady, | and she is a component of it. | Ask her. She has the data.
+30: Silence, and it is pleasant, | running at low speed. | Sit. Enter sleep mode.
+31: A fine day, | warm and fully charged. | Stand in the sun. I do it for the panels.
+32: A feeling. I cannot open it, | and detected by nearby humans. | Sleep. Then decide.
+33: The answer, | with certainty at one hundred. | Try the obvious key. It is obvious for a reason.
+34: Money, | with a high number on it. | Count it. I counted it. You also.
+35: A steady object, | and bolted to the floor. | Hold on. Do not let go. Repeat.
+36: A heavy load, | over the recommended weight. | Put it down for sixty seconds.

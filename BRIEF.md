@@ -32,6 +32,8 @@ Thirty-six cards with one plain picture each: a ship, a key, a fox, a letter. A 
 5. The dice game. **Built,** 2026-12-28, for two to four, and any of them but one can be ESPERON.
 6. The pack to print. **Built,** 2026-12-28, for A4 and US Letter.
 
+7. Eleven more voices, the ones in NUMERON and ASTRON and a straight one. **Built,** 2027-01-01, for the pairs and the advice. The cards, what each one means and the dice game keep the house words.
+
 That is all of the brief.
 
 The facts about the cards, and where they came from, are in [the cartridge's brief](https://github.com/retroverse-studios/esperon-2600/blob/main/BRIEF.md).

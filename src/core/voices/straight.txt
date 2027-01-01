@@ -1,0 +1,36 @@
+1: News, | arriving soon. | Expect a message.
+2: A small piece of luck, | with a little luck in it. | Try something small.
+3: A journey, | at a distance. | Go and see it in person.
+4: Home and family, | to do with home. | Begin at home.
+5: Something with deep roots, | growing slowly. | Allow it time.
+6: Confusion, | and unclear. | Wait until it is clearer.
+7: Something you want, | with a complication. | Ask what the motive is.
+8: An ending, | and finished. | Accept that it is over.
+9: A gift or a kind word, | offered kindly. | Thank somebody.
+10: A sudden decision, | ended quickly. | Decide now.
+11: A quarrel, | repeated many times. | Stop arguing about it.
+12: Talk, | with some worry about it. | Speak to them directly.
+13: Something new and small, | at an early stage. | Begin with a small step.
+14: Something clever or dishonest, | and not fully honest. | Check the details.
+15: Somebody strong, | with power behind it. | Be generous.
+16: Hope, | and worth aiming for. | Choose one aim and keep to it.
+17: A change for the better, | and improving. | Make one change.
+18: A friend, | and reliable. | Ask a friend for help.
+19: An office or an institution, | and rather distant. | Step back and look at it.
+20: A group of people, | in public. | Go and meet people.
+21: An obstacle, | and delayed. | Find a way round it.
+22: A choice, | with two options. | Choose one.
+23: A worry or a small loss, | getting smaller. | Fix the small loss first.
+24: Love, | and important to you. | Say how you feel.
+25: A promise or a contract, | with conditions. | Do what you agreed to do.
+26: Something you do not know yet, | and not yet public. | Find out more.
+27: A written message, | in writing. | Put it in writing.
+28: A man, or you, | connected with a man or with you. | Ask the person it concerns.
+29: A woman, or you, | connected with a woman or with you. | Talk to the person it concerns.
+30: Peace, | and calm. | Rest for a while.
+31: Success, | and going well. | Spend time outdoors.
+32: A strong feeling, | and noticed by others. | Decide tomorrow.
+33: An answer, | without doubt. | Try the obvious answer.
+34: Money, | and valuable. | Count what you have.
+35: Something steady, | and lasting. | Continue.
+36: A burden, | and hard to carry. | Take a rest from it.

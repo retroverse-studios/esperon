@@ -1,14 +1,15 @@
 import { inline, title } from '../core/names';
 import { card, tell, type Reading } from '../core/reading';
+import { VOICES, type Voice } from '../core/voices';
 import { ACROSS, small } from './Board';
 
 /** A reading for the printer. It is not seen on the screen. */
-export function Paper({ reading, asked, note, when }: { reading: Reading; asked: string; note: string; when: string }) {
-  const { parts, tries } = tell(reading), { layout, cards } = reading;
+export function Paper({ reading, voice, asked, note, when }: { reading: Reading; voice: Voice; asked: string; note: string; when: string }) {
+  const { parts, tries } = tell(reading, voice), { layout, cards } = reading;
   return (
     <section className="paper" aria-hidden="true">
       <h1>{asked.trim() || 'A reading'}</h1>
-      <p>ESPERON, {when}. {title(reading)}.</p>
+      <p>ESPERON, {when}. {title(reading)}. {VOICES[voice].by}</p>
       <div className="sheet" data-layout={layout}>
         <div className="laid" style={{ gridTemplateColumns: `repeat(${ACROSS[layout]}, 1fr)` }}>{cards.map((c) => <img key={c} src={small(c)} width="240" height="347" alt="" />)}</div>
         <div>

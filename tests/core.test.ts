@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import cases from './cases.json';
 import { CARDS, COUNT, link, pair, tell, unlink, type Layout, type Reading } from '../src/core/reading';
 import { below, dice, shuffle } from '../src/core/shuffle';
+import { parse, voiced, VOICES, type Voice } from '../src/core/voices';
 
 const TABLE: Exclude<Layout, 'cart'>[] = ['pair', 'three', 'nine', 'all'];
 const deal = (layout: Layout): Reading => ({ layout, cards: shuffle().slice(0, COUNT[layout]), ...(layout === 'all' ? { me: 28 + below(2) } : {}) });
@@ -64,6 +65,28 @@ describe('a reading', () => {
     expect(() => tell({ layout: 'three', cards: [1, 2] })).toThrow();
     expect(() => tell({ layout: 'pair', cards: [1, 37] })).toThrow();
   });
+});
+
+describe('the voices', () => {
+  const who = (Object.keys(VOICES) as Voice[]).filter((v) => v !== 'house'), files = import.meta.glob<string>('../src/core/voices/*.txt', { query: '?raw', import: 'default', eager: true });
+  it('have words of their own for every card, and no two the same', () => {
+    expect(who).toHaveLength(11); expect(Object.keys(files)).toHaveLength(11);
+    for (const v of who) {
+      const all = parse(files[`../src/core/voices/${v}.txt`]!); expect(all).toHaveLength(36); expect(new Set(all.flat()).size, v).toBe(108);
+      for (const w of all) { expect(w[0]).toMatch(/^[A-Z].*,$/); expect(w[1]).toMatch(/^[a-z].*[.!?]$/); expect(w[2]).toMatch(/^[A-Z].*[.!?]$/); for (const t of w) expect(t).not.toMatch(/[—–|'"]|\s\s/); }
+    }
+  });
+  it('give advice of their own for every card', () => {
+    for (const c of CARDS) { const b = c.number === 1 ? 2 : 1; expect(new Set([...who, 'house' as Voice].map((v) => tell({ layout: 'pair', cards: [b, c.number] }, v).tries)).size, c.name).toBe(12); }
+  });
+  it('tell the same cards in the same places', () => {
+    for (const layout of [...TABLE, 'cart'] as Layout[]) {
+      const r = layout === 'cart' ? unlink(cases[0]!.code)! : deal(layout), house = tell(r), shape = (t: typeof house) => [t.around, ...t.parts.map((p) => [p.name, p.lies, p.at])];
+      for (const v of who) { const t = tell(r, v); expect(shape(t)).toEqual(shape(house)); }
+      expect(tell(r, 'house')).toEqual(house);
+    }
+  });
+  it('are only these', () => { expect(voiced('pirate')).toBe(true); for (const v of ['', 'toString', null, 3]) expect(voiced(v)).toBe(false); });
 });
 
 describe('a link', () => {

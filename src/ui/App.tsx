@@ -3,6 +3,7 @@ import { inline, LAYOUTS, placeOf, same, title } from '../core/names';
 import { card, GENTLEMAN, LADY, link, tell, unlink, type Reading } from '../core/reading';
 import { put, read as shelf, type Saved } from '../core/shelf';
 import { shuffle } from '../core/shuffle';
+import { voiced, type Voice } from '../core/voices';
 import { Board, large, small } from './Board';
 import { Cards } from './Cards';
 import { Front, type Way } from './Front';
@@ -12,6 +13,7 @@ import { Lay } from './Lay';
 import { Own } from './Own';
 import { Paper } from './Paper';
 import { day, Shelf } from './Shelf';
+import { Teller } from './Teller';
 
 const CARTRIDGE = 'https://esperon-2600.retroverse.studio/';
 const CODE = 'https://github.com/retroverse-studios/esperon';
@@ -23,6 +25,9 @@ type Open = { reading: Reading; code: string; dealt: boolean };
 /** A browser may refuse to say what it has stored. */
 const stored = (): Saved[] => { try { return shelf(localStorage); } catch { return []; } };
 
+/** Who told the last one. It is not in a link, so a friend hears it in the voice that they chose. */
+const VOICE = 'esperon-voice', teller = (): Voice => { try { const v = localStorage.getItem(VOICE); return voiced(v) ? v : 'house'; } catch { return 'house'; } };
+
 export function App() {
   const [way, setWay] = useState<Way | null>(null);
   const [open, setOpen] = useState<Open | null>(null);
@@ -33,6 +38,7 @@ export function App() {
   const [note, setNote] = useState('');
   const [said, say] = useState('');
   const [leaving, setLeaving] = useState(false);
+  const [voice, hear] = useState(teller);
   const top = useRef<HTMLHeadingElement>(null);
 
   const clear = () => { setOpen(null); setWay(null); ask(''); setKept(null); setNote(''); say(''); setLeaving(false); };
@@ -93,14 +99,14 @@ export function App() {
       </header>
       <main>
         {place === 'game' ? <Game /> : place ? <Cards place={place} />
-          : open ? <Table key={open.code} head={top} {...open} question={question} again={again}>
+          : open ? <Table key={open.code} head={top} {...open} question={question} again={again} voice={voice} onVoice={(v) => { hear(v); try { localStorage.setItem(VOICE, v); } catch { /* then it is for this visit only */ } }}>
             <Keep question={question} ask={(q) => { ask(q); say(''); setLeaving(false); }} note={note} write={(n) => { setNote(n); say(''); setLeaving(false); }}
               saved={kept !== null} changed={loose} said={said} leaving={leaving} save={save} leave={leave} />
           </Table>
           : way ? (
             <section>
               <h1 ref={top} tabIndex={-1}>{question || (way === 'own' ? 'Your own cards' : way === 'all' ? 'Which card is you?' : LAYOUTS[way].name)}</h1>
-              {way === 'own' ? <Own onRead={show} /> : way === 'all' ? <Who onPick={(me) => show({ layout: 'all', cards: shuffle(), me }, true)} asked={!!question} /> : <Lay key={way} layout={way} onRead={(cards) => show({ layout: way, cards })} />}
+              {way === 'own' ? <Own onRead={show} /> : way === 'all' ? <Who onPick={(me) => show({ layout: 'all', cards: shuffle(), me }, true)} asked={!!question} /> : <Lay key={way} layout={way} voice={voice} onRead={(cards) => show({ layout: way, cards })} />}
               <p className="back"><button className="plain" onClick={again}>Start again</button></p>
             </section>
           ) : (
@@ -113,7 +119,7 @@ export function App() {
         <p>The cards come from a board game of about 1799, and the meanings from many people since. The words here are our own. <a href="https://github.com/retroverse-studios/esperon-2600/blob/main/BRIEF.md#where-the-facts-came-from">Where we read about them</a>.</p>
         <p>ESPERON is made by <a href="https://2600.retroverse.studio/">RetroVerse Studios</a> with the help of generative AI models. They painted the cards too, in the look of old prints. <a href={CODE + '/blob/main/AI-USE.md'}>How AI was used</a>.</p>
       </footer>
-      {open && !place && <Paper reading={open.reading} asked={question} note={note} when={day(kept?.saved ?? new Date().toISOString())} />}
+      {open && !place && <Paper reading={open.reading} voice={voice} asked={question} note={note} when={day(kept?.saved ?? new Date().toISOString())} />}
     </>
   );
 }
@@ -128,10 +134,10 @@ function Who({ onPick, asked }: { onPick: (me: number) => void; asked: boolean }
   );
 }
 
-function Table({ head, reading, dealt, question, again, children }: Open & {
-  head: React.RefObject<HTMLHeadingElement | null>; question: string; again: () => void; children: React.ReactNode;
+function Table({ head, reading, dealt, question, again, voice, onVoice, children }: Open & {
+  head: React.RefObject<HTMLHeadingElement | null>; question: string; again: () => void; voice: Voice; onVoice: (v: Voice) => void; children: React.ReactNode;
 }) {
-  const { layout, cards, me } = reading, { parts, tries, around } = tell(reading);
+  const { layout, cards, me } = reading, { parts, tries, around } = tell(reading, voice);
   const [part, setPart] = useState<number | null>(null), [chosen, choose] = useState<number | null>(null), [copied, setCopied] = useState('');
   const square = around !== null, one = layout === 'pair';
   const used = [...new Set([...(square ? [around] : []), ...parts.flatMap((p) => p.at)])].map((at) => cards[at]!);
@@ -147,6 +153,7 @@ function Table({ head, reading, dealt, question, again, children }: Open & {
           <p className="look" role="status">{c ? <><b>{c.name}.</b> {c.means} <a href={`#card-${c.number}`}>More about it</a></> : 'Tap a card to see what it means.'}</p>
         </div>
         <div className="told">
+          <Teller voice={voice} onVoice={onVoice} />
           {layout === 'nine' && <p>The card in the middle stands for you, or for what you asked about.</p>}
           {square && layout !== 'nine' && <p>{card(me!).name} is you. The cards that touch it make the reading{layout === 'all' ? ', and the rest are only on the table' : ''}.</p>}
           {one ? <p>{card(cards[0]!).name}, coloured by {inline(cards[1]!)}. The first card is the thing, and the second says what sort.</p> : (
